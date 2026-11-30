@@ -30,10 +30,7 @@ export function DevolucaoForm() {
   useEffect(() => {
     locacaoProcessoService
       .detalhar(id)
-      .then((d) => {
-        setDetalhe(d);
-        setDados((atual) => ({ ...atual, kmDevolucao: d.locacao.kmRetirada }));
-      })
+      .then(setDetalhe)
       .catch((e: unknown) => setErro(mensagemErro(e)))
       .finally(() => setCarregando(false));
   }, [id]);
@@ -45,7 +42,7 @@ export function DevolucaoForm() {
   const diaria = detalhe?.categoria?.valorLocacao ?? 0;
   const diarias = locacao ? calcularDiarias(locacao.dataRetirada, dados.dataDevolucaoReal) : 0;
   const novoValor = locacao ? calcularValorLocacao(locacao.dataRetirada, dados.dataDevolucaoReal, diaria) : 0;
-  const kmInvalido = locacao ? dados.kmDevolucao < locacao.kmRetirada : false; // RN04
+  const kmInvalido = locacao ? dados.kmDevolucao > 0 && dados.kmDevolucao < locacao.kmRetirada : false; // RN04
 
   const finalizar = async () => {
     setErro("");
@@ -120,6 +117,8 @@ export function DevolucaoForm() {
                 name="kmDevolucao"
                 type="number"
                 min={locacao?.kmRetirada}
+                placeholder={locacao ? `mínimo ${formatarKm(locacao.kmRetirada)}` : undefined}
+                help="Km mostrado no painel do carro na devolução."
                 value={dados.kmDevolucao}
                 onChange={(v) => alterar("kmDevolucao", Number(v))}
                 error={kmInvalido ? `Não pode ser menor que o km de retirada (${formatarKm(locacao?.kmRetirada ?? 0)}).` : undefined}

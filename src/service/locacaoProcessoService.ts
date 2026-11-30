@@ -175,6 +175,7 @@ export const locacaoProcessoService = {
     if (new Date(dados.dataDevolucaoReal) <= new Date(locacao.dataRetirada)) {
       throw new RegraNegocioError("A data de devolução real deve ser posterior à data de retirada.");
     }
+    if (!dados.kmDevolucao) throw new RegraNegocioError("Informe o km de devolução.");
     // RN04
     if (dados.kmDevolucao < locacao.kmRetirada) {
       throw new RegraNegocioError(

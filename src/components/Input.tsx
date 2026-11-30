@@ -33,14 +33,20 @@ export function Input({
   help,
   icon,
 }: InputProps) {
+  // Em campos numéricos, o zero aparece vazio (com "0" de dica). Assim o usuário
+  // apaga e digita normalmente, sem o zero "grudado" na frente (ex.: 020000).
+  const numerico = type === "number";
+  const exibido = numerico && value === 0 ? "" : value;
+
   const campo = (
     <input
       id={name}
       name={name}
       type={type}
+      inputMode={numerico ? "decimal" : undefined}
       className={`form-control ${error ? "is-invalid" : ""}`}
-      value={value}
-      placeholder={placeholder}
+      value={exibido}
+      placeholder={placeholder ?? (numerico ? "0" : undefined)}
       disabled={disabled}
       required={required}
       min={min}
