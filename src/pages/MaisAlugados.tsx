@@ -11,6 +11,11 @@ import { categoriaService } from "../service/categoriaService";
 import { frotaService, type ModeloRanking } from "../service/frotaService";
 import { formatarMoeda } from "../utils/formatadores";
 
+/** Vai direto para a locação se houver um carro disponível; senão, abre os detalhes. */
+function destino(r: ModeloRanking): string {
+  return r.veiculoDisponivelId ? `/locacoes/nova?veiculo=${r.veiculoDisponivelId}` : `/frota/${r.veiculoId ?? ""}`;
+}
+
 const medalhas = ["text-warning", "text-light", "text-danger-emphasis"];
 
 export function MaisAlugados() {
@@ -37,7 +42,7 @@ export function MaisAlugados() {
 
   return (
     <>
-      <PageHeader title="Modelos mais alugados" icon="trophy" subtitle="Ranking calculado a partir de todas as locações (exceto canceladas)." />
+      <PageHeader title="Modelos mais alugados" icon="trophy" subtitle="Ranking calculado a partir de todas as locações (exceto canceladas). Clique em um carro para alugá-lo." />
       {erro && <Alert type="danger" message={erro} />}
 
       <div className="d-flex flex-wrap gap-2 mb-4">
@@ -57,7 +62,10 @@ export function MaisAlugados() {
           <div className="row g-4 mb-4">
             {podio.map((r, i) => (
               <div key={r.modelo.id} className={`col-md-4 ${i === 0 ? "order-md-2" : i === 1 ? "order-md-1" : "order-md-3"}`}>
-                <div className={`card bg-dark h-100 overflow-hidden ${i === 0 ? "border-warning border-2 shadow-lg" : "border-secondary-subtle"}`}>
+                <Link
+                  to={destino(r)}
+                  className={`card bg-dark h-100 overflow-hidden text-decoration-none text-reset ${i === 0 ? "border-warning border-2 shadow-lg" : "border-secondary-subtle"}`}
+                >
                   <div className="position-relative">
                     <CarImage src={r.modelo.imagemUrl} alt={r.modelo.nome} />
                     <span className="position-absolute top-0 start-0 m-2 badge rounded-pill text-bg-dark fs-6 border border-warning">
@@ -74,7 +82,17 @@ export function MaisAlugados() {
                       <span className="text-secondary">Receita:</span> {formatarMoeda(r.receita)}
                     </div>
                   </div>
-                </div>
+                  <div className={`card-footer text-center fw-bold ${r.veiculoDisponivelId ? "bg-warning text-dark" : "text-secondary"}`}>
+                    {r.veiculoDisponivelId ? (
+                      <>
+                        <i className="bi bi-key-fill me-2" aria-hidden="true" />
+                        Alugar agora
+                      </>
+                    ) : (
+                      "Indisponível no momento · ver detalhes"
+                    )}
+                  </div>
+                </Link>
               </div>
             ))}
           </div>
@@ -85,7 +103,7 @@ export function MaisAlugados() {
               {restante.map((r, i) => (
                 <Link
                   key={r.modelo.id}
-                  to={`/frota?classe=${r.categoria?.id ?? ""}`}
+                  to={destino(r)}
                   className="list-group-item list-group-item-action bg-dark d-flex align-items-center gap-3 py-3"
                 >
                   <span className="fs-5 fw-bold text-secondary" style={{ width: 36 }}>{i + 4}º</span>
@@ -103,6 +121,9 @@ export function MaisAlugados() {
                   <div className="text-end">
                     <div className="fw-bold text-warning">{r.totalLocacoes}x</div>
                     <div className="small text-secondary">{formatarMoeda(r.receita)}</div>
+                    <div className={`small fw-semibold ${r.veiculoDisponivelId ? "text-warning" : "text-secondary"}`}>
+                      {r.veiculoDisponivelId ? "Alugar →" : "Indisponível"}
+                    </div>
                   </div>
                 </Link>
               ))}

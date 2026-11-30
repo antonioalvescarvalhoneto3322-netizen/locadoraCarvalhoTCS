@@ -6,15 +6,19 @@ import { StatusBadge } from "./StatusBadge";
 
 interface CarCardProps {
   item: VeiculoCompleto;
+  /** Para onde o card leva (padrão: detalhes do veículo). */
+  to?: string;
+  /** Texto do rodapé (padrão: "Ver potência e detalhes"). */
+  cta?: string;
 }
 
 /** Card de um veículo na vitrine da frota. Ao clicar, abre os detalhes. */
-export function CarCard({ item }: CarCardProps) {
+export function CarCard({ item, to, cta = "Ver potência e detalhes" }: CarCardProps) {
   const { veiculo, modelo, marca, categoria, situacao } = item;
 
   return (
     <Link
-      to={`/frota/${veiculo.id}`}
+      to={to ?? `/frota/${veiculo.id}`}
       className="card h-100 bg-dark border-secondary-subtle text-decoration-none text-reset shadow-sm overflow-hidden"
     >
       <div className="position-relative">
@@ -41,7 +45,7 @@ export function CarCard({ item }: CarCardProps) {
         </div>
       </div>
       <div className="card-footer border-secondary-subtle text-center text-warning small fw-semibold">
-        Ver potência e detalhes <i className="bi bi-arrow-right" aria-hidden="true" />
+        {cta} <i className="bi bi-arrow-right" aria-hidden="true" />
       </div>
     </Link>
   );

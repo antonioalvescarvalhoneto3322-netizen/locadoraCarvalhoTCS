@@ -27,6 +27,10 @@ export interface ModeloRanking {
   categoria?: Categoria;
   totalLocacoes: number;
   receita: number;
+  /** Um veículo deste modelo que está disponível agora (para ir direto à locação). */
+  veiculoDisponivelId?: string;
+  /** Qualquer veículo deste modelo (para abrir os detalhes quando nenhum está disponível). */
+  veiculoId?: string;
 }
 
 /** RF16: locado se tem locação ABERTA; em manutenção se tem manutenção EM_ANDAMENTO. */
@@ -80,12 +84,13 @@ export const frotaService = {
 
   /** Ranking dos modelos mais alugados (locações canceladas não contam). */
   async rankingMaisAlugados(): Promise<ModeloRanking[]> {
-    const [veiculos, modelos, marcas, categorias, locacoes] = await Promise.all([
+    const [veiculos, modelos, marcas, categorias, locacoes, manutencoes] = await Promise.all([
       veiculoService.listar(),
       modeloService.listar(),
       marcaService.listar(),
       categoriaService.listar(),
       locacaoService.listar(),
+      manutencaoService.listar(),
     ]);
     const veiculosMap = porId(veiculos);
     const marcasMap = porId(marcas);
@@ -105,12 +110,16 @@ export const frotaService = {
       .filter((m) => contagem.has(m.id ?? ""))
       .map((modelo) => {
         const dados = contagem.get(modelo.id ?? "") ?? { total: 0, receita: 0 };
+        const doModelo = veiculos.filter((v) => v.modeloId === modelo.id);
+        const disponivel = doModelo.find((v) => calcularSituacao(v.id ?? "", locacoes, manutencoes) === "DISPONIVEL");
         return {
           modelo,
           marca: marcasMap.get(modelo.marcaId),
           categoria: categoriasMap.get(modelo.categoriaId),
           totalLocacoes: dados.total,
           receita: dados.receita,
+          veiculoDisponivelId: disponivel?.id,
+          veiculoId: doModelo[0]?.id,
         };
       })
       .sort((a, b) => b.totalLocacoes - a.totalLocacoes || b.receita - a.receita);
