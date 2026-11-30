@@ -38,7 +38,7 @@ export function MarcaForm() {
           name="nome"
           value={dados.nome}
           onChange={(v) => form.alterar("nome", v)}
-          placeholder="Ex.: Toyota"
+          placeholder="Ex.: Porsche"
           error={form.erros.nome}
           required
         />

@@ -2,715 +2,880 @@
   "marcas": [
     {
       "id": "1",
-      "nome": "Volkswagen"
-    },
-    {
-      "id": "2",
-      "nome": "Chevrolet"
-    },
-    {
-      "id": "3",
-      "nome": "Fiat"
-    },
-    {
-      "id": "4",
-      "nome": "Toyota"
-    },
-    {
-      "id": "5",
-      "nome": "Hyundai"
-    },
-    {
-      "id": "6",
-      "nome": "Ford"
-    },
-    {
-      "id": "7",
-      "nome": "Mitsubishi"
-    },
-    {
-      "id": "8",
-      "nome": "RAM"
-    },
-    {
-      "id": "9",
-      "nome": "Nissan"
-    },
-    {
-      "id": "10",
       "nome": "BMW"
     },
     {
-      "id": "11",
-      "nome": "Porsche"
+      "id": "2",
+      "nome": "Ferrari"
     },
     {
-      "id": "12",
+      "id": "3",
+      "nome": "GWM"
+    },
+    {
+      "id": "4",
+      "nome": "Lamborghini"
+    },
+    {
+      "id": "5",
       "nome": "Mercedes-Benz"
     },
     {
-      "id": "13",
-      "nome": "Volvo"
+      "id": "6",
+      "nome": "Porsche"
     },
     {
-      "id": "14",
-      "nome": "Ferrari"
+      "id": "7",
+      "nome": "Volvo"
     }
   ],
   "categorias": [
     {
       "id": "1",
-      "nome": "Essencial",
-      "valorLocacao": 119.9,
-      "icone": "car-front",
-      "descricao": "Carros populares, econômicos e fáceis de dirigir no dia a dia. Até R$ 50 mil."
+      "nome": "Executivo",
+      "valorLocacao": 1290,
+      "icone": "briefcase",
+      "descricao": "Sedãs e SUVs de luxo para viagens de negócios e família, com conforto e tecnologia de ponta."
     },
     {
       "id": "2",
-      "nome": "Off-Road",
-      "valorLocacao": 389.9,
-      "icone": "truck-front",
-      "descricao": "Caminhonetes robustas para estrada de terra, fazenda e trabalho pesado. Até R$ 700 mil."
+      "nome": "Esportivo",
+      "valorLocacao": 2990,
+      "icone": "speedometer2",
+      "descricao": "Esportivos de alta performance: BMW M, Mercedes-AMG e Porsche 911."
     },
     {
       "id": "3",
-      "nome": "Prestige",
-      "valorLocacao": 1490,
+      "nome": "Supercarro",
+      "valorLocacao": 8990,
       "icone": "gem",
-      "descricao": "Esportivos e carros de luxo para ocasiões especiais. Até R$ 1,5 milhão."
+      "descricao": "Ferrari e Lamborghini: o topo do automobilismo para uma experiência inesquecível."
     }
   ],
   "modelos": [
     {
       "id": "1",
-      "nome": "Gol \"Bola\" 1.0",
-      "ano": 1998,
-      "motor": "1.0 8V AP",
-      "potenciaCv": 54,
-      "valorMercado": 16000,
-      "imagemUrl": "/carros/gol.jpg",
+      "nome": "M2 Coupé",
+      "ano": 2025,
+      "motor": "3.0 I6 Biturbo",
+      "potenciaCv": 480,
+      "valorMercado": 720000,
+      "imagemUrl": "/carros/bmw-m2-coupe.webp",
       "marcaId": "1",
-      "categoriaId": "1"
+      "categoriaId": "2"
     },
     {
       "id": "2",
-      "nome": "Polo 1.6 Sedan",
-      "ano": 2013,
-      "motor": "1.6 8V Total Flex",
-      "potenciaCv": 104,
-      "valorMercado": 38000,
-      "imagemUrl": "/carros/polo-2013.jpg",
+      "nome": "M3 Competition",
+      "ano": 2025,
+      "motor": "3.0 I6 Biturbo",
+      "potenciaCv": 530,
+      "valorMercado": 900000,
+      "imagemUrl": "/carros/bmw-m3-competition.webp",
       "marcaId": "1",
-      "categoriaId": "1"
+      "categoriaId": "2"
     },
     {
       "id": "3",
-      "nome": "Onix 1.0 LT",
-      "ano": 2019,
-      "motor": "1.0 SPE/4 Flex",
-      "potenciaCv": 80,
-      "valorMercado": 49000,
-      "imagemUrl": "/carros/onix.jpg",
-      "marcaId": "2",
-      "categoriaId": "1"
+      "nome": "M4 Competition",
+      "ano": 2025,
+      "motor": "3.0 I6 Biturbo",
+      "potenciaCv": 530,
+      "valorMercado": 950000,
+      "imagemUrl": "/carros/bmw-m4-competition.webp",
+      "marcaId": "1",
+      "categoriaId": "2"
     },
     {
       "id": "4",
-      "nome": "Polo 1.0 MPI",
-      "ano": 2018,
-      "motor": "1.0 MPI 12V Flex",
-      "potenciaCv": 84,
-      "valorMercado": 50000,
-      "imagemUrl": "/carros/polo.jpg",
+      "nome": "X6 xDrive40i M Sport",
+      "ano": 2025,
+      "motor": "3.0 I6 Turbo Mild-Hybrid",
+      "potenciaCv": 381,
+      "valorMercado": 900000,
+      "imagemUrl": "/carros/bmw-x6.webp",
       "marcaId": "1",
       "categoriaId": "1"
     },
     {
       "id": "5",
-      "nome": "Tracker 1.8 LTZ",
-      "ano": 2014,
-      "motor": "1.8 Ecotec Flex",
-      "potenciaCv": 144,
-      "valorMercado": 48000,
-      "imagemUrl": "/carros/tracker.jpg",
-      "marcaId": "2",
+      "nome": "X7 xDrive40i M Sport",
+      "ano": 2025,
+      "motor": "3.0 I6 Turbo Mild-Hybrid",
+      "potenciaCv": 381,
+      "valorMercado": 1100000,
+      "imagemUrl": "/carros/bmw-x7.webp",
+      "marcaId": "1",
       "categoriaId": "1"
     },
     {
       "id": "6",
-      "nome": "Grand Siena 1.4",
-      "ano": 2015,
-      "motor": "1.4 Fire Evo Flex",
-      "potenciaCv": 88,
-      "valorMercado": 35000,
-      "imagemUrl": "/carros/siena.jpg",
-      "marcaId": "3",
-      "categoriaId": "1"
+      "nome": "12Cilindri",
+      "ano": 2025,
+      "motor": "6.5 V12 Aspirado",
+      "potenciaCv": 830,
+      "valorMercado": 6500000,
+      "imagemUrl": "/carros/ferrari-12cilindri.webp",
+      "marcaId": "2",
+      "categoriaId": "3"
     },
     {
       "id": "7",
-      "nome": "Corolla XEi 1.8",
-      "ano": 2006,
-      "motor": "1.8 16V VVT-i",
-      "potenciaCv": 136,
-      "valorMercado": 39000,
-      "imagemUrl": "/carros/corolla.jpg",
-      "marcaId": "4",
-      "categoriaId": "1"
+      "nome": "296 GTB",
+      "ano": 2024,
+      "motor": "3.0 V6 Biturbo Híbrido",
+      "potenciaCv": 830,
+      "valorMercado": 4000000,
+      "imagemUrl": "/carros/ferrari-296-gtb.webp",
+      "marcaId": "2",
+      "categoriaId": "3"
     },
     {
       "id": "8",
-      "nome": "Uno Attractive 1.0",
-      "ano": 2012,
-      "motor": "1.0 Fire Evo Flex",
-      "potenciaCv": 75,
-      "valorMercado": 27000,
-      "imagemUrl": "/carros/uno.jpg",
-      "marcaId": "3",
-      "categoriaId": "1"
+      "nome": "296 GTS",
+      "ano": 2024,
+      "motor": "3.0 V6 Biturbo Híbrido",
+      "potenciaCv": 830,
+      "valorMercado": 4300000,
+      "imagemUrl": "/carros/ferrari-296-gts.webp",
+      "marcaId": "2",
+      "categoriaId": "3"
     },
     {
       "id": "9",
-      "nome": "Palio Attractive 1.4",
-      "ano": 2014,
-      "motor": "1.4 Fire Evo Flex",
-      "potenciaCv": 88,
-      "valorMercado": 33000,
-      "imagemUrl": "/carros/palio.jpg",
+      "nome": "812 GTS",
+      "ano": 2023,
+      "motor": "6.5 V12 Aspirado",
+      "potenciaCv": 800,
+      "valorMercado": 5000000,
+      "imagemUrl": "/carros/ferrari-812-gts.webp",
+      "marcaId": "2",
+      "categoriaId": "3"
+    },
+    {
+      "id": "10",
+      "nome": "Purosangue",
+      "ano": 2025,
+      "motor": "6.5 V12 Aspirado",
+      "potenciaCv": 725,
+      "valorMercado": 7500000,
+      "imagemUrl": "/carros/ferrari-purosangue.webp",
+      "marcaId": "2",
+      "categoriaId": "3"
+    },
+    {
+      "id": "11",
+      "nome": "Roma Spider",
+      "ano": 2025,
+      "motor": "3.9 V8 Biturbo",
+      "potenciaCv": 620,
+      "valorMercado": 3300000,
+      "imagemUrl": "/carros/ferrari-roma-spider.webp",
+      "marcaId": "2",
+      "categoriaId": "3"
+    },
+    {
+      "id": "12",
+      "nome": "SF90 Spider",
+      "ano": 2024,
+      "motor": "4.0 V8 Biturbo Híbrido",
+      "potenciaCv": 1000,
+      "valorMercado": 6000000,
+      "imagemUrl": "/carros/ferrari-sf90-spider.webp",
+      "marcaId": "2",
+      "categoriaId": "3"
+    },
+    {
+      "id": "13",
+      "nome": "SF90 Stradale",
+      "ano": 2024,
+      "motor": "4.0 V8 Biturbo Híbrido",
+      "potenciaCv": 1000,
+      "valorMercado": 5500000,
+      "imagemUrl": "/carros/ferrari-sf90-stradale.webp",
+      "marcaId": "2",
+      "categoriaId": "3"
+    },
+    {
+      "id": "14",
+      "nome": "Haval H6 GT",
+      "ano": 2025,
+      "motor": "1.5 Turbo Híbrido Plug-in",
+      "potenciaCv": 393,
+      "valorMercado": 330000,
+      "imagemUrl": "/carros/gwm-haval-h6-gt.webp",
       "marcaId": "3",
       "categoriaId": "1"
     },
     {
-      "id": "10",
-      "nome": "HB20 1.0 Comfort",
-      "ano": 2017,
-      "motor": "1.0 Kappa 12V Flex",
-      "potenciaCv": 80,
-      "valorMercado": 47000,
-      "imagemUrl": "/carros/hb20.jpg",
-      "marcaId": "5",
+      "id": "15",
+      "nome": "Haval H9",
+      "ano": 2025,
+      "motor": "2.4 Turbo Diesel",
+      "potenciaCv": 184,
+      "valorMercado": 400000,
+      "imagemUrl": "/carros/gwm-haval-h9.webp",
+      "marcaId": "3",
       "categoriaId": "1"
     },
     {
-      "id": "11",
-      "nome": "Ranger Limited 3.2",
-      "ano": 2022,
-      "motor": "3.2 Duratorq 5 cil. Diesel",
-      "potenciaCv": 200,
-      "valorMercado": 260000,
-      "imagemUrl": "/carros/ranger.jpg",
-      "marcaId": "6",
-      "categoriaId": "2"
-    },
-    {
-      "id": "12",
-      "nome": "L200 Triton Sport HPE-S",
-      "ano": 2023,
-      "motor": "2.4 MIVEC Turbo Diesel",
-      "potenciaCv": 190,
-      "valorMercado": 290000,
-      "imagemUrl": "/carros/l200.jpg",
-      "marcaId": "7",
-      "categoriaId": "2"
-    },
-    {
-      "id": "13",
-      "nome": "S10 High Country 2.8",
-      "ano": 2024,
-      "motor": "2.8 Duramax Turbo Diesel",
-      "potenciaCv": 207,
-      "valorMercado": 320000,
-      "imagemUrl": "/carros/s10.jpg",
-      "marcaId": "2",
-      "categoriaId": "2"
-    },
-    {
-      "id": "14",
-      "nome": "Amarok V6 Extreme",
-      "ano": 2023,
-      "motor": "3.0 V6 TDI Diesel",
-      "potenciaCv": 258,
-      "valorMercado": 340000,
-      "imagemUrl": "/carros/amarok.jpg",
-      "marcaId": "1",
-      "categoriaId": "2"
-    },
-    {
-      "id": "15",
-      "nome": "Hilux SRX 2.8",
-      "ano": 2024,
-      "motor": "2.8 Turbo Diesel 16V",
-      "potenciaCv": 204,
-      "valorMercado": 330000,
-      "imagemUrl": "/carros/hilux.jpg",
-      "marcaId": "4",
-      "categoriaId": "2"
-    },
-    {
       "id": "16",
-      "nome": "RAM 2500 Laramie",
-      "ano": 2024,
-      "motor": "6.7 Cummins I6 Turbo Diesel",
-      "potenciaCv": 365,
-      "valorMercado": 590000,
-      "imagemUrl": "/carros/ram.jpg",
-      "marcaId": "8",
-      "categoriaId": "2"
+      "nome": "Poer P30 Pro",
+      "ano": 2025,
+      "motor": "2.4 Turbo Diesel",
+      "potenciaCv": 184,
+      "valorMercado": 280000,
+      "imagemUrl": "/carros/gwm-poer-p30.webp",
+      "marcaId": "3",
+      "categoriaId": "1"
     },
     {
       "id": "17",
-      "nome": "F-150 Raptor",
-      "ano": 2023,
-      "motor": "3.5 V6 EcoBoost Biturbo",
-      "potenciaCv": 456,
-      "valorMercado": 680000,
-      "imagemUrl": "/carros/raptor.jpg",
-      "marcaId": "6",
-      "categoriaId": "2"
+      "nome": "Tank 300",
+      "ano": 2025,
+      "motor": "2.0 Turbo Híbrido",
+      "potenciaCv": 394,
+      "valorMercado": 390000,
+      "imagemUrl": "/carros/gwm-tank-300.webp",
+      "marcaId": "3",
+      "categoriaId": "1"
     },
     {
       "id": "18",
-      "nome": "Frontier Pro-4X",
-      "ano": 2024,
-      "motor": "2.3 Biturbo Diesel",
-      "potenciaCv": 190,
-      "valorMercado": 300000,
-      "imagemUrl": "/carros/frontier.jpg",
-      "marcaId": "9",
-      "categoriaId": "2"
+      "nome": "Wey 07",
+      "ano": 2025,
+      "motor": "1.5 Turbo Híbrido Plug-in",
+      "potenciaCv": 476,
+      "valorMercado": 450000,
+      "imagemUrl": "/carros/gwm-wey-07.webp",
+      "marcaId": "3",
+      "categoriaId": "1"
     },
     {
       "id": "19",
-      "nome": "320i M Sport",
-      "ano": 2024,
-      "motor": "2.0 TwinPower Turbo",
-      "potenciaCv": 184,
-      "valorMercado": 340000,
-      "imagemUrl": "/carros/bmw-320i.jpg",
-      "marcaId": "10",
+      "nome": "Revuelto",
+      "ano": 2025,
+      "motor": "6.5 V12 Híbrido",
+      "potenciaCv": 1015,
+      "valorMercado": 7000000,
+      "imagemUrl": "/carros/lamborghini-revuelto.webp",
+      "marcaId": "4",
       "categoriaId": "3"
     },
     {
       "id": "20",
-      "nome": "M4 Competition",
-      "ano": 2023,
-      "motor": "3.0 I6 Biturbo",
-      "potenciaCv": 510,
-      "valorMercado": 990000,
-      "imagemUrl": "/carros/bmw-m4.jpg",
-      "marcaId": "10",
+      "nome": "Temerario",
+      "ano": 2025,
+      "motor": "4.0 V8 Biturbo Híbrido",
+      "potenciaCv": 920,
+      "valorMercado": 5000000,
+      "imagemUrl": "/carros/lamborghini-temerario.webp",
+      "marcaId": "4",
       "categoriaId": "3"
     },
     {
       "id": "21",
-      "nome": "911 Carrera",
-      "ano": 2022,
-      "motor": "3.0 Boxer 6 Biturbo",
-      "potenciaCv": 385,
-      "valorMercado": 1150000,
-      "imagemUrl": "/carros/porsche-911.jpg",
-      "marcaId": "11",
+      "nome": "Urus SE",
+      "ano": 2025,
+      "motor": "4.0 V8 Biturbo Híbrido Plug-in",
+      "potenciaCv": 800,
+      "valorMercado": 4000000,
+      "imagemUrl": "/carros/lamborghini-urus-se.webp",
+      "marcaId": "4",
       "categoriaId": "3"
     },
     {
       "id": "22",
-      "nome": "Cayenne",
-      "ano": 2024,
-      "motor": "3.0 V6 Turbo",
-      "potenciaCv": 353,
-      "valorMercado": 750000,
-      "imagemUrl": "/carros/cayenne.jpg",
-      "marcaId": "11",
-      "categoriaId": "3"
+      "nome": "AMG SL 63 S E Performance",
+      "ano": 2025,
+      "motor": "4.0 V8 Biturbo Híbrido",
+      "potenciaCv": 816,
+      "valorMercado": 1900000,
+      "imagemUrl": "/carros/mercedes-amg-sl-63.webp",
+      "marcaId": "5",
+      "categoriaId": "2"
     },
     {
       "id": "23",
-      "nome": "C 300 AMG Line",
-      "ano": 2024,
-      "motor": "2.0 Turbo + EQ Boost",
-      "potenciaCv": 258,
-      "valorMercado": 420000,
-      "imagemUrl": "/carros/mercedes-c300.jpg",
-      "marcaId": "12",
-      "categoriaId": "3"
+      "nome": "AMG C 63 S E Performance",
+      "ano": 2025,
+      "motor": "2.0 Turbo Híbrido Plug-in",
+      "potenciaCv": 680,
+      "valorMercado": 1100000,
+      "imagemUrl": "/carros/mercedes-amg-c63.webp",
+      "marcaId": "5",
+      "categoriaId": "2"
     },
     {
       "id": "24",
-      "nome": "AMG GLE 53 4MATIC+",
-      "ano": 2023,
-      "motor": "3.0 I6 Turbo + EQ Boost",
-      "potenciaCv": 435,
-      "valorMercado": 950000,
-      "imagemUrl": "/carros/mercedes-gle.jpg",
-      "marcaId": "12",
-      "categoriaId": "3"
+      "nome": "AMG GLC 43 Coupé",
+      "ano": 2024,
+      "motor": "2.0 Turbo",
+      "potenciaCv": 421,
+      "valorMercado": 750000,
+      "imagemUrl": "/carros/mercedes-amg-glc-43-coupe.webp",
+      "marcaId": "5",
+      "categoriaId": "2"
     },
     {
       "id": "25",
-      "nome": "XC90 T8 Ultimate",
-      "ano": 2024,
-      "motor": "2.0 Turbo Híbrido Plug-in",
-      "potenciaCv": 455,
-      "valorMercado": 620000,
-      "imagemUrl": "/carros/volvo-xc90.jpg",
-      "marcaId": "13",
-      "categoriaId": "3"
+      "nome": "AMG G 63",
+      "ano": 2025,
+      "motor": "4.0 V8 Biturbo",
+      "potenciaCv": 585,
+      "valorMercado": 2300000,
+      "imagemUrl": "/carros/mercedes-amg-g63.webp",
+      "marcaId": "5",
+      "categoriaId": "2"
     },
     {
       "id": "26",
-      "nome": "XC60 T8 Ultimate",
-      "ano": 2024,
-      "motor": "2.0 Turbo Híbrido Plug-in",
-      "potenciaCv": 455,
-      "valorMercado": 450000,
-      "imagemUrl": "/carros/volvo-xc60.jpg",
-      "marcaId": "13",
-      "categoriaId": "3"
+      "nome": "AMG GT 63 S E Performance",
+      "ano": 2025,
+      "motor": "4.0 V8 Biturbo Híbrido",
+      "potenciaCv": 843,
+      "valorMercado": 2200000,
+      "imagemUrl": "/carros/mercedes-amg-gt63.webp",
+      "marcaId": "5",
+      "categoriaId": "2"
     },
     {
       "id": "27",
-      "nome": "California T",
-      "ano": 2016,
-      "motor": "3.9 V8 Biturbo",
-      "potenciaCv": 560,
-      "valorMercado": 1250000,
-      "imagemUrl": "/carros/ferrari-california.jpg",
-      "marcaId": "14",
-      "categoriaId": "3"
+      "nome": "E 300",
+      "ano": 2025,
+      "motor": "2.0 Turbo Mild-Hybrid",
+      "potenciaCv": 258,
+      "valorMercado": 600000,
+      "imagemUrl": "/carros/mercedes-e300.webp",
+      "marcaId": "5",
+      "categoriaId": "1"
     },
     {
       "id": "28",
-      "nome": "458 Italia",
-      "ano": 2012,
-      "motor": "4.5 V8 Aspirado",
-      "potenciaCv": 570,
-      "valorMercado": 1490000,
-      "imagemUrl": "/carros/ferrari-458.jpg",
-      "marcaId": "14",
-      "categoriaId": "3"
+      "nome": "GLE 450 d 4MATIC",
+      "ano": 2025,
+      "motor": "3.0 I6 Turbo Diesel",
+      "potenciaCv": 367,
+      "valorMercado": 900000,
+      "imagemUrl": "/carros/mercedes-gle-450d.webp",
+      "marcaId": "5",
+      "categoriaId": "1"
+    },
+    {
+      "id": "29",
+      "nome": "AMG GLE 53 Coupé",
+      "ano": 2025,
+      "motor": "3.0 I6 Turbo Mild-Hybrid",
+      "potenciaCv": 435,
+      "valorMercado": 1000000,
+      "imagemUrl": "/carros/mercedes-gle-coupe.webp",
+      "marcaId": "5",
+      "categoriaId": "1"
+    },
+    {
+      "id": "30",
+      "nome": "GLS 450 4MATIC",
+      "ano": 2025,
+      "motor": "3.0 I6 Turbo Mild-Hybrid",
+      "potenciaCv": 381,
+      "valorMercado": 1000000,
+      "imagemUrl": "/carros/mercedes-gls-450.webp",
+      "marcaId": "5",
+      "categoriaId": "1"
+    },
+    {
+      "id": "31",
+      "nome": "S 580 4MATIC",
+      "ano": 2024,
+      "motor": "4.0 V8 Biturbo Mild-Hybrid",
+      "potenciaCv": 503,
+      "valorMercado": 1700000,
+      "imagemUrl": "/carros/mercedes-s580.webp",
+      "marcaId": "5",
+      "categoriaId": "1"
+    },
+    {
+      "id": "32",
+      "nome": "911 Carrera",
+      "ano": 2025,
+      "motor": "3.0 Boxer 6 Biturbo",
+      "potenciaCv": 394,
+      "valorMercado": 1200000,
+      "imagemUrl": "/carros/porsche-911-carrera.webp",
+      "marcaId": "6",
+      "categoriaId": "2"
+    },
+    {
+      "id": "33",
+      "nome": "Cayenne",
+      "ano": 2025,
+      "motor": "3.0 V6 Turbo",
+      "potenciaCv": 353,
+      "valorMercado": 800000,
+      "imagemUrl": "/carros/porsche-cayenne.webp",
+      "marcaId": "6",
+      "categoriaId": "1"
+    },
+    {
+      "id": "34",
+      "nome": "Macan",
+      "ano": 2025,
+      "motor": "2.0 Turbo",
+      "potenciaCv": 265,
+      "valorMercado": 550000,
+      "imagemUrl": "/carros/porsche-macan.webp",
+      "marcaId": "6",
+      "categoriaId": "1"
+    },
+    {
+      "id": "35",
+      "nome": "Panamera",
+      "ano": 2025,
+      "motor": "2.9 V6 Biturbo",
+      "potenciaCv": 353,
+      "valorMercado": 1000000,
+      "imagemUrl": "/carros/porsche-panamera.webp",
+      "marcaId": "6",
+      "categoriaId": "1"
+    },
+    {
+      "id": "36",
+      "nome": "EX30 Ultra",
+      "ano": 2025,
+      "motor": "Elétrico",
+      "potenciaCv": 272,
+      "valorMercado": 250000,
+      "imagemUrl": "/carros/volvo-ex30.webp",
+      "marcaId": "7",
+      "categoriaId": "1"
+    },
+    {
+      "id": "37",
+      "nome": "EX90 Ultra",
+      "ano": 2025,
+      "motor": "Elétrico (dois motores)",
+      "potenciaCv": 517,
+      "valorMercado": 900000,
+      "imagemUrl": "/carros/volvo-ex90.webp",
+      "marcaId": "7",
+      "categoriaId": "1"
+    },
+    {
+      "id": "38",
+      "nome": "XC60 T8 Ultimate",
+      "ano": 2025,
+      "motor": "2.0 Turbo Híbrido Plug-in",
+      "potenciaCv": 455,
+      "valorMercado": 450000,
+      "imagemUrl": "/carros/volvo-xc60.webp",
+      "marcaId": "7",
+      "categoriaId": "1"
+    },
+    {
+      "id": "39",
+      "nome": "XC90 T8 Ultimate",
+      "ano": 2025,
+      "motor": "2.0 Turbo Híbrido Plug-in",
+      "potenciaCv": 455,
+      "valorMercado": 620000,
+      "imagemUrl": "/carros/volvo-xc90.webp",
+      "marcaId": "7",
+      "categoriaId": "1"
     }
   ],
   "veiculos": [
     {
       "id": "1",
-      "chassi": "9BW01ZZZ98B107919",
-      "placa": "LUB1B47",
-      "anoFabricacao": 1998,
+      "chassi": "WCV01LX25B1079190",
+      "placa": "NUZ1D47",
+      "anoFabricacao": 2025,
       "cor": "Branco",
-      "kmRodado": 187765,
+      "kmRodado": 4312,
       "modeloId": "1"
     },
     {
       "id": "2",
-      "chassi": "9BW02ZZZ13C115838",
-      "placa": "PXE2C84",
-      "anoFabricacao": 2013,
-      "cor": "Preto",
-      "kmRodado": 122283,
+      "chassi": "WCV02LX25C1158380",
+      "placa": "WBG2G84",
+      "anoFabricacao": 2025,
+      "cor": "Cinza",
+      "kmRodado": 4459,
       "modeloId": "2"
     },
     {
       "id": "3",
-      "chassi": "9BW03ZZZ19D123757",
-      "placa": "TAH3D31",
-      "anoFabricacao": 2019,
-      "cor": "Cinza",
-      "kmRodado": 68295,
+      "chassi": "WCV03LX25D1237570",
+      "placa": "DJP3K31",
+      "anoFabricacao": 2025,
+      "cor": "Azul",
+      "kmRodado": 5780,
       "modeloId": "3"
     },
     {
       "id": "4",
-      "chassi": "9BW04ZZZ18E131676",
-      "placa": "WDL4E68",
-      "anoFabricacao": 2018,
-      "cor": "Vermelho",
-      "kmRodado": 77861,
+      "chassi": "WCV04LX25E1316760",
+      "placa": "LSX4N68",
+      "anoFabricacao": 2025,
+      "cor": "Azul",
+      "kmRodado": 8918,
       "modeloId": "4"
     },
     {
       "id": "5",
-      "chassi": "9BW05ZZZ14F139595",
-      "placa": "ZGP5F15",
-      "anoFabricacao": 2014,
+      "chassi": "WCV05LX25F1395950",
+      "placa": "UZE5S15",
+      "anoFabricacao": 2025,
       "cor": "Azul",
-      "kmRodado": 114398,
+      "kmRodado": 10001,
       "modeloId": "5"
     },
     {
       "id": "6",
-      "chassi": "9BW06ZZZ15G147514",
-      "placa": "CKT6G52",
-      "anoFabricacao": 2015,
-      "cor": "Amarelo",
-      "kmRodado": 105048,
+      "chassi": "WCV06LX25G1475140",
+      "placa": "BGM6V52",
+      "anoFabricacao": 2025,
+      "cor": "Vermelho",
+      "kmRodado": 2667,
       "modeloId": "6"
     },
     {
       "id": "7",
-      "chassi": "9BW07ZZZ06H155433",
-      "placa": "FNW7H89",
-      "anoFabricacao": 2006,
-      "cor": "Prata",
-      "kmRodado": 190256,
+      "chassi": "WCV07LX24H1554330",
+      "placa": "JPV7Y89",
+      "anoFabricacao": 2024,
+      "cor": "Vermelho",
+      "kmRodado": 4778,
       "modeloId": "7"
     },
     {
       "id": "8",
-      "chassi": "9BW08ZZZ12J163352",
-      "placa": "JSZ8J36",
-      "anoFabricacao": 2012,
-      "cor": "Branco",
-      "kmRodado": 133831,
+      "chassi": "WCV08LX24J1633520",
+      "placa": "SXC8B36",
+      "anoFabricacao": 2024,
+      "cor": "Vermelho",
+      "kmRodado": 4746,
       "modeloId": "8"
     },
     {
       "id": "9",
-      "chassi": "9BW09ZZZ14K171271",
-      "placa": "MVC9K73",
-      "anoFabricacao": 2014,
-      "cor": "Preto",
-      "kmRodado": 115497,
+      "chassi": "WCV09LX23K1712710",
+      "placa": "ZEK9E73",
+      "anoFabricacao": 2023,
+      "cor": "Vermelho",
+      "kmRodado": 6678,
       "modeloId": "9"
     },
     {
       "id": "10",
-      "chassi": "9BW10ZZZ17L179190",
-      "placa": "RYF0L20",
-      "anoFabricacao": 2017,
-      "cor": "Cinza",
-      "kmRodado": 88655,
+      "chassi": "WCV10LX25L1791900",
+      "placa": "GMT0H20",
+      "anoFabricacao": 2025,
+      "cor": "Vermelho",
+      "kmRodado": 3514,
       "modeloId": "10"
     },
     {
       "id": "11",
-      "chassi": "9BW11ZZZ22M187109",
-      "placa": "UBJ1M57",
-      "anoFabricacao": 2022,
-      "cor": "Vermelho",
-      "kmRodado": 60692,
+      "chassi": "WCV11LX25M1871090",
+      "placa": "PVA1L57",
+      "anoFabricacao": 2025,
+      "cor": "Azul",
+      "kmRodado": 3403,
       "modeloId": "11"
     },
     {
       "id": "12",
-      "chassi": "9BW12ZZZ23N195028",
-      "placa": "XEM2N94",
-      "anoFabricacao": 2023,
-      "cor": "Azul",
-      "kmRodado": 45196,
+      "chassi": "WCV12LX24N1950280",
+      "placa": "XCH2P94",
+      "anoFabricacao": 2024,
+      "cor": "Vermelho",
+      "kmRodado": 5335,
       "modeloId": "12"
     },
     {
       "id": "13",
-      "chassi": "9BW13ZZZ24P202947",
-      "placa": "AHR3P41",
+      "chassi": "WCV13LX24P2029470",
+      "placa": "EKR3T41",
       "anoFabricacao": 2024,
-      "cor": "Amarelo",
-      "kmRodado": 34210,
+      "cor": "Vermelho",
+      "kmRodado": 5635,
       "modeloId": "13"
     },
     {
       "id": "14",
-      "chassi": "9BW14ZZZ23R210866",
-      "placa": "DLU4R78",
-      "anoFabricacao": 2023,
-      "cor": "Prata",
-      "kmRodado": 47060,
+      "chassi": "WCV14LX25R2108660",
+      "placa": "MTY4W78",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 10389,
       "modeloId": "14"
     },
     {
       "id": "15",
-      "chassi": "9BW15ZZZ24S218785",
-      "placa": "GPX5S25",
-      "anoFabricacao": 2024,
-      "cor": "Branco",
-      "kmRodado": 35365,
+      "chassi": "WCV15LX25S2187850",
+      "placa": "VAF5Z25",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 11647,
       "modeloId": "15"
     },
     {
       "id": "16",
-      "chassi": "9BW16ZZZ24T226704",
-      "placa": "KTA6T62",
-      "anoFabricacao": 2024,
+      "chassi": "WCV16LX25T2267040",
+      "placa": "CHN6C62",
+      "anoFabricacao": 2025,
       "cor": "Preto",
-      "kmRodado": 33062,
+      "kmRodado": 10683,
       "modeloId": "16"
     },
     {
       "id": "17",
-      "chassi": "9BW17ZZZ23U234623",
-      "placa": "NWD7U99",
-      "anoFabricacao": 2023,
-      "cor": "Cinza",
-      "kmRodado": 47028,
+      "chassi": "WCV17LX25U2346230",
+      "placa": "KRW7F99",
+      "anoFabricacao": 2025,
+      "cor": "Prata",
+      "kmRodado": 11591,
       "modeloId": "17"
     },
     {
       "id": "18",
-      "chassi": "9BW18ZZZ24V242542",
-      "placa": "SZG8V46",
-      "anoFabricacao": 2024,
-      "cor": "Vermelho",
-      "kmRodado": 33794,
+      "chassi": "WCV18LX25V2425420",
+      "placa": "TYD8J46",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 10977,
       "modeloId": "18"
     },
     {
       "id": "19",
-      "chassi": "9BW19ZZZ24W250461",
-      "placa": "VCK9W83",
-      "anoFabricacao": 2024,
-      "cor": "Azul",
-      "kmRodado": 16150,
+      "chassi": "WCV19LX25W2504610",
+      "placa": "AFL9M83",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 4689,
       "modeloId": "19"
     },
     {
       "id": "20",
-      "chassi": "9BW20ZZZ23X258380",
-      "placa": "YFN0X30",
-      "anoFabricacao": 2023,
-      "cor": "Amarelo",
-      "kmRodado": 20077,
+      "chassi": "WCV20LX25X2583800",
+      "placa": "HNU0R30",
+      "anoFabricacao": 2025,
+      "cor": "Laranja",
+      "kmRodado": 4726,
       "modeloId": "20"
     },
     {
       "id": "21",
-      "chassi": "9BW21ZZZ22Y266299",
-      "placa": "BJS1Y67",
-      "anoFabricacao": 2022,
-      "cor": "Prata",
-      "kmRodado": 24876,
+      "chassi": "WCV21LX25Y2662990",
+      "placa": "RWB1U67",
+      "anoFabricacao": 2025,
+      "cor": "Branco",
+      "kmRodado": 5564,
       "modeloId": "21"
     },
     {
       "id": "22",
-      "chassi": "9BW22ZZZ24Z274218",
-      "placa": "EMV2Z14",
-      "anoFabricacao": 2024,
-      "cor": "Branco",
-      "kmRodado": 16560,
+      "chassi": "WCV22LX25Z2742180",
+      "placa": "YDJ2X14",
+      "anoFabricacao": 2025,
+      "cor": "Cinza",
+      "kmRodado": 7400,
       "modeloId": "22"
     },
     {
       "id": "23",
-      "chassi": "9BW23ZZZ24A282137",
-      "placa": "HRY3A51",
-      "anoFabricacao": 2024,
+      "chassi": "WCV23LX25A2821370",
+      "placa": "FLS3A51",
+      "anoFabricacao": 2025,
       "cor": "Preto",
-      "kmRodado": 17186,
+      "kmRodado": 7547,
       "modeloId": "23"
     },
     {
       "id": "24",
-      "chassi": "9BW24ZZZ23B290056",
-      "placa": "LUB4B88",
-      "anoFabricacao": 2023,
-      "cor": "Cinza",
-      "kmRodado": 21542,
+      "chassi": "WCV24LX24B2900560",
+      "placa": "NUZ4D88",
+      "anoFabricacao": 2024,
+      "cor": "Preto",
+      "kmRodado": 11859,
       "modeloId": "24"
     },
     {
       "id": "25",
-      "chassi": "9BW25ZZZ24C297975",
-      "placa": "PXE5C35",
-      "anoFabricacao": 2024,
-      "cor": "Vermelho",
-      "kmRodado": 18097,
+      "chassi": "WCV25LX25C2979750",
+      "placa": "WBG5G35",
+      "anoFabricacao": 2025,
+      "cor": "Branco",
+      "kmRodado": 9482,
       "modeloId": "25"
     },
     {
       "id": "26",
-      "chassi": "9BW26ZZZ24D305894",
-      "placa": "TAH6D72",
-      "anoFabricacao": 2024,
-      "cor": "Azul",
-      "kmRodado": 18025,
+      "chassi": "WCV26LX25D3058940",
+      "placa": "DJP6K72",
+      "anoFabricacao": 2025,
+      "cor": "Prata",
+      "kmRodado": 7988,
       "modeloId": "26"
     },
     {
       "id": "27",
-      "chassi": "9BW27ZZZ16E313813",
-      "placa": "WDL7E19",
-      "anoFabricacao": 2016,
-      "cor": "Vermelho",
-      "kmRodado": 52391,
+      "chassi": "WCV27LX25E3138130",
+      "placa": "LSX7N19",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 12886,
       "modeloId": "27"
     },
     {
       "id": "28",
-      "chassi": "9BW28ZZZ12F321732",
-      "placa": "ZGP8F56",
-      "anoFabricacao": 2012,
-      "cor": "Vermelho",
-      "kmRodado": 69967,
+      "chassi": "WCV28LX25F3217320",
+      "placa": "UZE8S56",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 12447,
       "modeloId": "28"
     },
     {
       "id": "29",
-      "chassi": "9BW29ZZZ19G329651",
-      "placa": "CKT9G93",
-      "anoFabricacao": 2019,
-      "cor": "Branco",
-      "kmRodado": 77432,
-      "modeloId": "3"
+      "chassi": "WCV29LX25G3296510",
+      "placa": "BGM9V93",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 12594,
+      "modeloId": "29"
     },
     {
       "id": "30",
-      "chassi": "9BW30ZZZ24H337570",
-      "placa": "FNW0H40",
-      "anoFabricacao": 2024,
-      "cor": "Preto",
-      "kmRodado": 41344,
-      "modeloId": "15"
+      "chassi": "WCV30LX25H3375700",
+      "placa": "JPV0Y40",
+      "anoFabricacao": 2025,
+      "cor": "Branco",
+      "kmRodado": 12742,
+      "modeloId": "30"
     },
     {
       "id": "31",
-      "chassi": "9BW31ZZZ18J345489",
-      "placa": "JSZ1J77",
-      "anoFabricacao": 2018,
-      "cor": "Amarelo",
-      "kmRodado": 86647,
-      "modeloId": "4"
+      "chassi": "WCV31LX24J3454890",
+      "placa": "SXC1B77",
+      "anoFabricacao": 2024,
+      "cor": "Branco",
+      "kmRodado": 21780,
+      "modeloId": "31"
+    },
+    {
+      "id": "32",
+      "chassi": "WCV32LX25K3534080",
+      "placa": "ZEK2E24",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 9477,
+      "modeloId": "32"
+    },
+    {
+      "id": "33",
+      "chassi": "WCV33LX25L3613270",
+      "placa": "GMT3H61",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 16515,
+      "modeloId": "33"
+    },
+    {
+      "id": "34",
+      "chassi": "WCV34LX25M3692460",
+      "placa": "PVA4L98",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 13330,
+      "modeloId": "34"
+    },
+    {
+      "id": "35",
+      "chassi": "WCV35LX25N3771650",
+      "placa": "XCH5P45",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 14212,
+      "modeloId": "35"
+    },
+    {
+      "id": "36",
+      "chassi": "WCV36LX25P3850840",
+      "placa": "EKR6T82",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 13624,
+      "modeloId": "36"
+    },
+    {
+      "id": "37",
+      "chassi": "WCV37LX25R3930030",
+      "placa": "MTY7W29",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 13771,
+      "modeloId": "37"
+    },
+    {
+      "id": "38",
+      "chassi": "WCV38LX25S4009220",
+      "placa": "VAF8Z66",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 13918,
+      "modeloId": "38"
+    },
+    {
+      "id": "39",
+      "chassi": "WCV39LX25T4088410",
+      "placa": "CHN9C13",
+      "anoFabricacao": 2025,
+      "cor": "Preto",
+      "kmRodado": 15351,
+      "modeloId": "39"
     }
   ],
   "manutencoes": [
     {
       "id": "1",
       "data": "2026-08-15",
-      "descricao": "Troca de óleo e filtros",
-      "valor": 680,
+      "descricao": "Revisão programada e troca de óleo",
+      "valor": 4800,
       "status": "CONCLUIDA",
-      "veiculoId": "7"
+      "veiculoId": "33"
     },
     {
       "id": "2",
       "data": "2026-10-02",
-      "descricao": "Alinhamento, balanceamento e rodízio de pneus",
-      "valor": 320,
+      "descricao": "Troca dos pneus traseiros (Michelin Pilot Sport)",
+      "valor": 9600,
       "status": "CONCLUIDA",
       "veiculoId": "3"
     },
     {
       "id": "3",
       "data": "2026-09-20",
-      "descricao": "Revisão dos 60.000 km",
-      "valor": 2450,
+      "descricao": "Revisão dos 20.000 km",
+      "valor": 12500,
       "status": "CONCLUIDA",
-      "veiculoId": "30"
+      "veiculoId": "25"
     },
     {
       "id": "4",
       "data": "2026-11-25",
-      "descricao": "Substituição das pastilhas e discos de freio",
-      "valor": 3890,
+      "descricao": "Substituição dos discos de freio de carbono-cerâmica",
+      "valor": 68000,
       "status": "EM_ANDAMENTO",
-      "veiculoId": "16"
+      "veiculoId": "19"
     },
     {
       "id": "5",
       "data": "2026-11-27",
-      "descricao": "Troca da correia dentada",
-      "valor": 950,
+      "descricao": "Atualização de software e revisão do sistema híbrido",
+      "valor": 3500,
       "status": "EM_ANDAMENTO",
-      "veiculoId": "1"
+      "veiculoId": "18"
     }
   ],
   "clientes": [
@@ -779,368 +944,368 @@
     {
       "id": "1",
       "dataRetirada": "2026-06-02T09:00",
-      "dataDevolucaoPrevista": "2026-06-07T09:00",
-      "kmRetirada": 32695,
-      "valorTotal": 1949.5,
+      "dataDevolucaoPrevista": "2026-06-06T09:00",
+      "kmRetirada": 13183,
+      "valorTotal": 5160,
       "status": "FINALIZADA",
       "clienteId": "4",
-      "veiculoId": "15",
-      "dataDevolucaoReal": "2026-06-07T09:00",
-      "kmDevolucao": 33795
+      "veiculoId": "33",
+      "dataDevolucaoReal": "2026-06-06T09:00",
+      "kmDevolucao": 13903
     },
     {
       "id": "2",
-      "dataRetirada": "2026-06-05T08:00",
-      "dataDevolucaoPrevista": "2026-06-08T08:00",
-      "kmRetirada": 66549,
-      "valorTotal": 359.7,
+      "dataRetirada": "2026-06-06T10:00",
+      "dataDevolucaoPrevista": "2026-06-08T10:00",
+      "kmRetirada": 7841,
+      "valorTotal": 5980,
       "status": "FINALIZADA",
-      "clienteId": "1",
-      "veiculoId": "3",
-      "dataDevolucaoReal": "2026-06-08T08:00",
-      "kmDevolucao": 67066
+      "clienteId": "5",
+      "veiculoId": "25",
+      "dataDevolucaoReal": "2026-06-08T10:00",
+      "kmDevolucao": 8158
     },
     {
       "id": "3",
-      "dataRetirada": "2026-06-10T10:00",
-      "dataDevolucaoPrevista": "2026-06-14T10:00",
-      "kmRetirada": 76265,
-      "valorTotal": 479.6,
+      "dataRetirada": "2026-06-11T09:00",
+      "dataDevolucaoPrevista": "2026-06-13T09:00",
+      "kmRetirada": 4606,
+      "valorTotal": 5980,
       "status": "FINALIZADA",
       "clienteId": "2",
-      "veiculoId": "4",
-      "dataDevolucaoReal": "2026-06-14T10:00",
-      "kmDevolucao": 76979
+      "veiculoId": "3",
+      "dataDevolucaoReal": "2026-06-13T09:00",
+      "kmDevolucao": 4960
     },
     {
       "id": "4",
-      "dataRetirada": "2026-06-14T14:00",
-      "dataDevolucaoPrevista": "2026-06-16T14:00",
-      "kmRetirada": 15461,
-      "valorTotal": 2980,
+      "dataRetirada": "2026-06-15T14:00",
+      "dataDevolucaoPrevista": "2026-06-18T14:00",
+      "kmRetirada": 21219,
+      "valorTotal": 3870,
       "status": "FINALIZADA",
       "clienteId": "5",
-      "veiculoId": "19",
-      "dataDevolucaoReal": "2026-06-16T14:00",
-      "kmDevolucao": 15722
+      "veiculoId": "31",
+      "dataDevolucaoReal": "2026-06-18T14:00",
+      "kmDevolucao": 21780
     },
     {
       "id": "5",
-      "dataRetirada": "2026-06-20T07:30",
-      "dataDevolucaoPrevista": "2026-06-27T07:30",
-      "kmRetirada": 38191,
-      "valorTotal": 3119.2,
+      "dataRetirada": "2026-06-21T10:00",
+      "dataDevolucaoPrevista": "2026-06-23T10:00",
+      "kmRetirada": 4873,
+      "valorTotal": 17980,
       "status": "FINALIZADA",
       "clienteId": "3",
-      "veiculoId": "30",
-      "dataDevolucaoReal": "2026-06-28T07:30",
-      "kmDevolucao": 40009
+      "veiculoId": "21",
+      "dataDevolucaoReal": "2026-06-23T10:00",
+      "kmDevolucao": 5111
     },
     {
       "id": "6",
-      "dataRetirada": "2026-06-25T09:00",
-      "dataDevolucaoPrevista": "2026-07-01T09:00",
-      "kmRetirada": 58430,
-      "valorTotal": 2339.4,
+      "dataRetirada": "2026-06-26T08:00",
+      "dataDevolucaoPrevista": "2026-07-01T08:00",
+      "kmRetirada": 13903,
+      "valorTotal": 7740,
       "status": "FINALIZADA",
-      "clienteId": "4",
-      "veiculoId": "11",
-      "dataDevolucaoReal": "2026-07-01T09:00",
-      "kmDevolucao": 59755
+      "clienteId": "1",
+      "veiculoId": "33",
+      "dataDevolucaoReal": "2026-07-02T08:00",
+      "kmDevolucao": 14988
     },
     {
       "id": "7",
-      "dataRetirada": "2026-07-01T08:00",
-      "dataDevolucaoPrevista": "2026-07-06T08:00",
-      "kmRetirada": 76074,
-      "valorTotal": 599.5,
+      "dataRetirada": "2026-07-02T09:00",
+      "dataDevolucaoPrevista": "2026-07-04T09:00",
+      "kmRetirada": 8871,
+      "valorTotal": 5980,
       "status": "FINALIZADA",
       "clienteId": "2",
-      "veiculoId": "29",
-      "dataDevolucaoReal": "2026-07-06T08:00",
-      "kmDevolucao": 76916
+      "veiculoId": "32",
+      "dataDevolucaoReal": "2026-07-04T09:00",
+      "kmDevolucao": 9193
     },
     {
       "id": "8",
-      "dataRetirada": "2026-07-04T09:00",
-      "dataDevolucaoPrevista": "2026-07-06T09:00",
-      "kmRetirada": 187366,
-      "valorTotal": 239.8,
+      "dataRetirada": "2026-07-07T08:00",
+      "dataDevolucaoPrevista": "2026-07-10T08:00",
+      "kmRetirada": 8158,
+      "valorTotal": 8970,
       "status": "FINALIZADA",
-      "clienteId": "1",
-      "veiculoId": "1",
-      "dataDevolucaoReal": "2026-07-06T09:00",
-      "kmDevolucao": 187765
+      "clienteId": "4",
+      "veiculoId": "25",
+      "dataDevolucaoReal": "2026-07-10T08:00",
+      "kmDevolucao": 8657
     },
     {
       "id": "9",
-      "dataRetirada": "2026-07-10T08:00",
-      "dataDevolucaoPrevista": "2026-07-14T08:00",
-      "kmRetirada": 33795,
-      "valorTotal": 1559.6,
+      "dataRetirada": "2026-07-12T09:00",
+      "dataDevolucaoPrevista": "2026-07-19T09:00",
+      "kmRetirada": 14065,
+      "valorTotal": 9030,
       "status": "FINALIZADA",
-      "clienteId": "3",
-      "veiculoId": "15",
-      "dataDevolucaoReal": "2026-07-14T08:00",
-      "kmDevolucao": 34701
+      "clienteId": "1",
+      "veiculoId": "39",
+      "dataDevolucaoReal": "2026-07-19T09:00",
+      "kmDevolucao": 15351
     },
     {
       "id": "10",
       "dataRetirada": "2026-07-18T15:00",
       "dataDevolucaoPrevista": "2026-07-19T15:00",
-      "kmRetirada": 24693,
-      "valorTotal": 1490,
+      "kmRetirada": 5482,
+      "valorTotal": 8990,
       "status": "FINALIZADA",
       "clienteId": "5",
-      "veiculoId": "21",
+      "veiculoId": "13",
       "dataDevolucaoReal": "2026-07-19T15:00",
-      "kmDevolucao": 24876
+      "kmDevolucao": 5635
     },
     {
       "id": "11",
-      "dataRetirada": "2026-07-22T09:00",
-      "dataDevolucaoPrevista": "2026-07-25T09:00",
-      "kmRetirada": 86157,
-      "valorTotal": 359.7,
+      "dataRetirada": "2026-07-23T08:00",
+      "dataDevolucaoPrevista": "2026-07-26T08:00",
+      "kmRetirada": 14988,
+      "valorTotal": 3870,
       "status": "FINALIZADA",
-      "clienteId": "1",
-      "veiculoId": "31",
-      "dataDevolucaoReal": "2026-07-25T09:00",
-      "kmDevolucao": 86647
+      "clienteId": "3",
+      "veiculoId": "33",
+      "dataDevolucaoReal": "2026-07-26T08:00",
+      "kmDevolucao": 15538
     },
     {
       "id": "12",
-      "dataRetirada": "2026-08-01T07:00",
-      "dataDevolucaoPrevista": "2026-08-11T07:00",
-      "kmRetirada": 31963,
-      "valorTotal": 3899,
+      "dataRetirada": "2026-08-01T09:00",
+      "dataDevolucaoPrevista": "2026-08-04T09:00",
+      "kmRetirada": 4960,
+      "valorTotal": 8970,
       "status": "FINALIZADA",
       "clienteId": "4",
-      "veiculoId": "13",
-      "dataDevolucaoReal": "2026-08-11T07:00",
-      "kmDevolucao": 34210
+      "veiculoId": "3",
+      "dataDevolucaoReal": "2026-08-04T09:00",
+      "kmDevolucao": 5427
     },
     {
       "id": "13",
-      "dataRetirada": "2026-08-06T08:00",
-      "dataDevolucaoPrevista": "2026-08-08T08:00",
-      "kmRetirada": 67066,
-      "valorTotal": 359.7,
+      "dataRetirada": "2026-08-08T10:00",
+      "dataDevolucaoPrevista": "2026-08-10T10:00",
+      "kmRetirada": 5111,
+      "valorTotal": 17980,
       "status": "FINALIZADA",
-      "clienteId": "3",
-      "veiculoId": "3",
-      "dataDevolucaoReal": "2026-08-09T08:00",
-      "kmDevolucao": 67630
+      "clienteId": "5",
+      "veiculoId": "21",
+      "dataDevolucaoReal": "2026-08-10T10:00",
+      "kmDevolucao": 5375
     },
     {
       "id": "14",
-      "dataRetirada": "2026-08-12T08:00",
-      "dataDevolucaoPrevista": "2026-08-17T08:00",
-      "kmRetirada": 45929,
-      "valorTotal": 1949.5,
+      "dataRetirada": "2026-08-12T07:00",
+      "dataDevolucaoPrevista": "2026-08-18T07:00",
+      "kmRetirada": 10536,
+      "valorTotal": 7740,
       "status": "FINALIZADA",
       "clienteId": "4",
-      "veiculoId": "14",
-      "dataDevolucaoReal": "2026-08-17T08:00",
-      "kmDevolucao": 47060
+      "veiculoId": "15",
+      "dataDevolucaoReal": "2026-08-18T07:00",
+      "kmDevolucao": 11647
     },
     {
       "id": "15",
       "dataRetirada": "2026-08-20T10:00",
-      "dataDevolucaoPrevista": "2026-08-23T10:00",
-      "kmRetirada": 15722,
-      "valorTotal": 4470,
+      "dataDevolucaoPrevista": "2026-08-22T10:00",
+      "kmRetirada": 8657,
+      "valorTotal": 5980,
       "status": "FINALIZADA",
       "clienteId": "2",
-      "veiculoId": "19",
-      "dataDevolucaoReal": "2026-08-23T10:00",
-      "kmDevolucao": 16150
+      "veiculoId": "25",
+      "dataDevolucaoReal": "2026-08-22T10:00",
+      "kmDevolucao": 9005
     },
     {
       "id": "16",
-      "dataRetirada": "2026-09-01T07:00",
-      "dataDevolucaoPrevista": "2026-09-07T07:00",
-      "kmRetirada": 40009,
-      "valorTotal": 2339.4,
+      "dataRetirada": "2026-09-01T09:00",
+      "dataDevolucaoPrevista": "2026-09-05T09:00",
+      "kmRetirada": 13477,
+      "valorTotal": 5160,
       "status": "FINALIZADA",
-      "clienteId": "4",
-      "veiculoId": "30",
-      "dataDevolucaoReal": "2026-09-07T07:00",
-      "kmDevolucao": 41344
+      "clienteId": "1",
+      "veiculoId": "35",
+      "dataDevolucaoReal": "2026-09-05T09:00",
+      "kmDevolucao": 14212
     },
     {
       "id": "17",
-      "dataRetirada": "2026-09-05T09:00",
-      "dataDevolucaoPrevista": "2026-09-09T09:00",
-      "kmRetirada": 189564,
-      "valorTotal": 479.6,
+      "dataRetirada": "2026-09-06T08:00",
+      "dataDevolucaoPrevista": "2026-09-08T08:00",
+      "kmRetirada": 15538,
+      "valorTotal": 2580,
       "status": "FINALIZADA",
-      "clienteId": "1",
-      "veiculoId": "7",
-      "dataDevolucaoReal": "2026-09-09T09:00",
-      "kmDevolucao": 190256
+      "clienteId": "2",
+      "veiculoId": "33",
+      "dataDevolucaoReal": "2026-09-08T08:00",
+      "kmDevolucao": 15950
     },
     {
       "id": "18",
       "dataRetirada": "2026-09-12T16:00",
       "dataDevolucaoPrevista": "2026-09-13T16:00",
-      "kmRetirada": 69758,
-      "valorTotal": 1490,
+      "kmRetirada": 4599,
+      "valorTotal": 8990,
       "status": "FINALIZADA",
       "clienteId": "5",
-      "veiculoId": "28",
+      "veiculoId": "7",
       "dataDevolucaoReal": "2026-09-13T16:00",
-      "kmDevolucao": 69967
+      "kmDevolucao": 4778
     },
     {
       "id": "19",
       "dataRetirada": "2026-09-18T08:00",
-      "dataDevolucaoPrevista": "2026-09-21T08:00",
-      "kmRetirada": 76916,
-      "valorTotal": 359.7,
+      "dataDevolucaoPrevista": "2026-09-23T08:00",
+      "kmRetirada": 9065,
+      "valorTotal": 6450,
       "status": "FINALIZADA",
-      "clienteId": "2",
-      "veiculoId": "29",
-      "dataDevolucaoReal": "2026-09-21T08:00",
-      "kmDevolucao": 77432
+      "clienteId": "3",
+      "veiculoId": "5",
+      "dataDevolucaoReal": "2026-09-23T08:00",
+      "kmDevolucao": 10001
     },
     {
       "id": "20",
       "dataRetirada": "2026-09-25T09:00",
       "dataDevolucaoPrevista": "2026-09-27T09:00",
-      "kmRetirada": 76979,
-      "valorTotal": 239.8,
+      "kmRetirada": 5427,
+      "valorTotal": 5980,
       "status": "FINALIZADA",
-      "clienteId": "3",
-      "veiculoId": "4",
+      "clienteId": "1",
+      "veiculoId": "3",
       "dataDevolucaoReal": "2026-09-27T09:00",
-      "kmDevolucao": 77372
+      "kmDevolucao": 5780
     },
     {
       "id": "21",
       "dataRetirada": "2026-10-03T10:00",
-      "dataDevolucaoPrevista": "2026-10-05T10:00",
-      "kmRetirada": 16926,
-      "valorTotal": 2980,
+      "dataDevolucaoPrevista": "2026-10-04T10:00",
+      "kmRetirada": 4579,
+      "valorTotal": 8990,
       "status": "FINALIZADA",
       "clienteId": "5",
-      "veiculoId": "23",
-      "dataDevolucaoReal": "2026-10-05T10:00",
-      "kmDevolucao": 17186
+      "veiculoId": "19",
+      "dataDevolucaoReal": "2026-10-04T10:00",
+      "kmDevolucao": 4689
     },
     {
       "id": "22",
       "dataRetirada": "2026-10-08T07:00",
-      "dataDevolucaoPrevista": "2026-10-12T07:00",
-      "kmRetirada": 59755,
-      "valorTotal": 1559.6,
+      "dataDevolucaoPrevista": "2026-10-11T07:00",
+      "kmRetirada": 9005,
+      "valorTotal": 8970,
       "status": "FINALIZADA",
       "clienteId": "3",
-      "veiculoId": "11",
-      "dataDevolucaoReal": "2026-10-12T07:00",
-      "kmDevolucao": 60692
+      "veiculoId": "25",
+      "dataDevolucaoReal": "2026-10-11T07:00",
+      "kmDevolucao": 9482
     },
     {
       "id": "23",
       "dataRetirada": "2026-10-15T08:00",
-      "dataDevolucaoPrevista": "2026-10-18T08:00",
-      "kmRetirada": 34701,
-      "valorTotal": 1169.7,
+      "dataDevolucaoPrevista": "2026-10-17T08:00",
+      "kmRetirada": 9193,
+      "valorTotal": 5980,
       "status": "FINALIZADA",
-      "clienteId": "2",
-      "veiculoId": "15",
-      "dataDevolucaoReal": "2026-10-18T08:00",
-      "kmDevolucao": 35365
+      "clienteId": "4",
+      "veiculoId": "32",
+      "dataDevolucaoReal": "2026-10-17T08:00",
+      "kmDevolucao": 9477
     },
     {
       "id": "24",
-      "dataRetirada": "2026-10-20T09:00",
-      "dataDevolucaoPrevista": "2026-10-25T09:00",
-      "kmRetirada": 87814,
-      "valorTotal": 599.5,
+      "dataRetirada": "2026-10-20T07:00",
+      "dataDevolucaoPrevista": "2026-10-24T07:00",
+      "kmRetirada": 10830,
+      "valorTotal": 5160,
       "status": "FINALIZADA",
-      "clienteId": "1",
-      "veiculoId": "10",
-      "dataDevolucaoReal": "2026-10-25T09:00",
-      "kmDevolucao": 88655
+      "clienteId": "4",
+      "veiculoId": "17",
+      "dataDevolucaoReal": "2026-10-24T07:00",
+      "kmDevolucao": 11591
     },
     {
       "id": "25",
       "dataRetirada": "2026-10-28T11:00",
-      "dataDevolucaoPrevista": "2026-10-31T11:00",
-      "kmRetirada": 17659,
-      "valorTotal": 4470,
+      "dataDevolucaoPrevista": "2026-10-30T11:00",
+      "kmRetirada": 3256,
+      "valorTotal": 17980,
       "status": "FINALIZADA",
       "clienteId": "5",
-      "veiculoId": "25",
-      "dataDevolucaoReal": "2026-10-31T11:00",
-      "kmDevolucao": 18097
+      "veiculoId": "10",
+      "dataDevolucaoReal": "2026-10-30T11:00",
+      "kmDevolucao": 3514
     },
     {
       "id": "26",
       "dataRetirada": "2026-11-02T08:00",
-      "dataDevolucaoPrevista": "2026-11-06T08:00",
-      "kmRetirada": 67630,
-      "valorTotal": 479.6,
+      "dataDevolucaoPrevista": "2026-11-05T08:00",
+      "kmRetirada": 15950,
+      "valorTotal": 3870,
       "status": "FINALIZADA",
-      "clienteId": "4",
-      "veiculoId": "3",
-      "dataDevolucaoReal": "2026-11-06T08:00",
-      "kmDevolucao": 68295
+      "clienteId": "1",
+      "veiculoId": "33",
+      "dataDevolucaoReal": "2026-11-05T08:00",
+      "kmDevolucao": 16515
     },
     {
       "id": "27",
-      "dataRetirada": "2026-11-08T07:00",
-      "dataDevolucaoPrevista": "2026-11-11T07:00",
-      "kmRetirada": 45196,
-      "valorTotal": 1169.7,
+      "dataRetirada": "2026-11-08T10:00",
+      "dataDevolucaoPrevista": "2026-11-09T10:00",
+      "kmRetirada": 4726,
+      "valorTotal": 8990,
       "status": "CANCELADA",
       "clienteId": "3",
-      "veiculoId": "12"
+      "veiculoId": "20"
     },
     {
       "id": "28",
       "dataRetirada": "2026-11-12T09:00",
-      "dataDevolucaoPrevista": "2026-11-15T09:00",
-      "kmRetirada": 77372,
-      "valorTotal": 359.7,
+      "dataDevolucaoPrevista": "2026-11-14T09:00",
+      "kmRetirada": 5375,
+      "valorTotal": 17980,
       "status": "FINALIZADA",
       "clienteId": "2",
-      "veiculoId": "4",
-      "dataDevolucaoReal": "2026-11-15T09:00",
-      "kmDevolucao": 77861
+      "veiculoId": "21",
+      "dataDevolucaoReal": "2026-11-14T09:00",
+      "kmDevolucao": 5564
     },
     {
       "id": "29",
       "dataRetirada": "2026-11-18T09:00",
-      "dataDevolucaoPrevista": "2026-11-20T09:00",
-      "kmRetirada": 114032,
-      "valorTotal": 239.8,
+      "dataDevolucaoPrevista": "2026-11-21T09:00",
+      "kmRetirada": 12300,
+      "valorTotal": 3870,
       "status": "FINALIZADA",
       "clienteId": "1",
-      "veiculoId": "5",
-      "dataDevolucaoReal": "2026-11-20T09:00",
-      "kmDevolucao": 114398
+      "veiculoId": "27",
+      "dataDevolucaoReal": "2026-11-21T09:00",
+      "kmDevolucao": 12886
     },
     {
       "id": "30",
       "dataRetirada": "2026-11-26T08:00",
-      "dataDevolucaoPrevista": "2026-12-03T08:00",
-      "kmRetirada": 35365,
-      "valorTotal": 2729.3,
+      "dataDevolucaoPrevista": "2026-12-01T08:00",
+      "kmRetirada": 9482,
+      "valorTotal": 14950,
       "status": "ABERTA",
       "clienteId": "4",
-      "veiculoId": "15"
+      "veiculoId": "25"
     },
     {
       "id": "31",
       "dataRetirada": "2026-11-28T10:00",
       "dataDevolucaoPrevista": "2026-12-01T10:00",
-      "kmRetirada": 20077,
-      "valorTotal": 4470,
+      "kmRetirada": 4312,
+      "valorTotal": 8970,
       "status": "ABERTA",
       "clienteId": "5",
-      "veiculoId": "20"
+      "veiculoId": "1"
     }
   ],
   "contratos": [
@@ -1154,56 +1319,56 @@
     {
       "id": "2",
       "numero": "CTR-2026-00002",
-      "dataEmissao": "2026-06-05",
+      "dataEmissao": "2026-06-06",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "2"
     },
     {
       "id": "3",
       "numero": "CTR-2026-00003",
-      "dataEmissao": "2026-06-10",
+      "dataEmissao": "2026-06-11",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "3"
     },
     {
       "id": "4",
       "numero": "CTR-2026-00004",
-      "dataEmissao": "2026-06-14",
+      "dataEmissao": "2026-06-15",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "4"
     },
     {
       "id": "5",
       "numero": "CTR-2026-00005",
-      "dataEmissao": "2026-06-20",
+      "dataEmissao": "2026-06-21",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "5"
     },
     {
       "id": "6",
       "numero": "CTR-2026-00006",
-      "dataEmissao": "2026-06-25",
+      "dataEmissao": "2026-06-26",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "6"
     },
     {
       "id": "7",
       "numero": "CTR-2026-00007",
-      "dataEmissao": "2026-07-01",
+      "dataEmissao": "2026-07-02",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "7"
     },
     {
       "id": "8",
       "numero": "CTR-2026-00008",
-      "dataEmissao": "2026-07-04",
+      "dataEmissao": "2026-07-07",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "8"
     },
     {
       "id": "9",
       "numero": "CTR-2026-00009",
-      "dataEmissao": "2026-07-10",
+      "dataEmissao": "2026-07-12",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "9"
     },
@@ -1217,7 +1382,7 @@
     {
       "id": "11",
       "numero": "CTR-2026-00011",
-      "dataEmissao": "2026-07-22",
+      "dataEmissao": "2026-07-23",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "11"
     },
@@ -1231,7 +1396,7 @@
     {
       "id": "13",
       "numero": "CTR-2026-00013",
-      "dataEmissao": "2026-08-06",
+      "dataEmissao": "2026-08-08",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "13"
     },
@@ -1259,7 +1424,7 @@
     {
       "id": "17",
       "numero": "CTR-2026-00017",
-      "dataEmissao": "2026-09-05",
+      "dataEmissao": "2026-09-06",
       "termos": "1. O locatário declara ter recebido o veículo nas condições descritas na vistoria de retirada.\n2. O veículo deve ser devolvido na data prevista, com o mesmo nível de combustível.\n3. Diárias excedentes serão cobradas pelo valor da categoria do veículo.\n4. Multas de trânsito ocorridas durante a locação são de responsabilidade do locatário.\n5. Danos não registrados na vistoria de retirada serão cobrados na devolução.",
       "locacaoId": "17"
     },
@@ -1367,7 +1532,7 @@
       "id": "1",
       "tipo": "RETIRADA",
       "data": "2026-06-02T09:00",
-      "km": 32695,
+      "km": 13183,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Veículo limpo, sem avarias.",
       "locacaoId": "1"
@@ -1375,8 +1540,8 @@
     {
       "id": "2",
       "tipo": "DEVOLUCAO",
-      "data": "2026-06-07T09:00",
-      "km": 33795,
+      "data": "2026-06-06T09:00",
+      "km": 13903,
       "nivelCombustivel": "3/4",
       "observacoes": "Devolvido com 3/4 do tanque.",
       "locacaoId": "1"
@@ -1384,17 +1549,17 @@
     {
       "id": "3",
       "tipo": "RETIRADA",
-      "data": "2026-06-05T08:00",
-      "km": 66549,
+      "data": "2026-06-06T10:00",
+      "km": 7841,
       "nivelCombustivel": "CHEIO",
-      "observacoes": "Pequeno risco no para-choque traseiro.",
+      "observacoes": "Pequeno risco na roda traseira esquerda.",
       "locacaoId": "2"
     },
     {
       "id": "4",
       "tipo": "DEVOLUCAO",
-      "data": "2026-06-08T08:00",
-      "km": 67066,
+      "data": "2026-06-08T10:00",
+      "km": 8158,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "2"
@@ -1402,8 +1567,8 @@
     {
       "id": "5",
       "tipo": "RETIRADA",
-      "data": "2026-06-10T10:00",
-      "km": 76265,
+      "data": "2026-06-11T09:00",
+      "km": 4606,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Pneus calibrados, tanque cheio.",
       "locacaoId": "3"
@@ -1411,8 +1576,8 @@
     {
       "id": "6",
       "tipo": "DEVOLUCAO",
-      "data": "2026-06-14T10:00",
-      "km": 76979,
+      "data": "2026-06-13T09:00",
+      "km": 4960,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "3"
@@ -1420,8 +1585,8 @@
     {
       "id": "7",
       "tipo": "RETIRADA",
-      "data": "2026-06-14T14:00",
-      "km": 15461,
+      "data": "2026-06-15T14:00",
+      "km": 21219,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Sem observações.",
       "locacaoId": "4"
@@ -1429,8 +1594,8 @@
     {
       "id": "8",
       "tipo": "DEVOLUCAO",
-      "data": "2026-06-16T14:00",
-      "km": 15722,
+      "data": "2026-06-18T14:00",
+      "km": 21780,
       "nivelCombustivel": "3/4",
       "observacoes": "Devolvido com 3/4 do tanque.",
       "locacaoId": "4"
@@ -1438,8 +1603,8 @@
     {
       "id": "9",
       "tipo": "RETIRADA",
-      "data": "2026-06-20T07:30",
-      "km": 38191,
+      "data": "2026-06-21T10:00",
+      "km": 4873,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Veículo limpo, sem avarias.",
       "locacaoId": "5"
@@ -1447,8 +1612,8 @@
     {
       "id": "10",
       "tipo": "DEVOLUCAO",
-      "data": "2026-06-28T07:30",
-      "km": 40009,
+      "data": "2026-06-23T10:00",
+      "km": 5111,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "5"
@@ -1456,17 +1621,17 @@
     {
       "id": "11",
       "tipo": "RETIRADA",
-      "data": "2026-06-25T09:00",
-      "km": 58430,
+      "data": "2026-06-26T08:00",
+      "km": 13903,
       "nivelCombustivel": "CHEIO",
-      "observacoes": "Pequeno risco no para-choque traseiro.",
+      "observacoes": "Pequeno risco na roda traseira esquerda.",
       "locacaoId": "6"
     },
     {
       "id": "12",
       "tipo": "DEVOLUCAO",
-      "data": "2026-07-01T09:00",
-      "km": 59755,
+      "data": "2026-07-02T08:00",
+      "km": 14988,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "6"
@@ -1474,8 +1639,8 @@
     {
       "id": "13",
       "tipo": "RETIRADA",
-      "data": "2026-07-01T08:00",
-      "km": 76074,
+      "data": "2026-07-02T09:00",
+      "km": 8871,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Pneus calibrados, tanque cheio.",
       "locacaoId": "7"
@@ -1483,8 +1648,8 @@
     {
       "id": "14",
       "tipo": "DEVOLUCAO",
-      "data": "2026-07-06T08:00",
-      "km": 76916,
+      "data": "2026-07-04T09:00",
+      "km": 9193,
       "nivelCombustivel": "3/4",
       "observacoes": "Devolvido com 3/4 do tanque.",
       "locacaoId": "7"
@@ -1492,8 +1657,8 @@
     {
       "id": "15",
       "tipo": "RETIRADA",
-      "data": "2026-07-04T09:00",
-      "km": 187366,
+      "data": "2026-07-07T08:00",
+      "km": 8158,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Sem observações.",
       "locacaoId": "8"
@@ -1501,8 +1666,8 @@
     {
       "id": "16",
       "tipo": "DEVOLUCAO",
-      "data": "2026-07-06T09:00",
-      "km": 187765,
+      "data": "2026-07-10T08:00",
+      "km": 8657,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "8"
@@ -1510,8 +1675,8 @@
     {
       "id": "17",
       "tipo": "RETIRADA",
-      "data": "2026-07-10T08:00",
-      "km": 33795,
+      "data": "2026-07-12T09:00",
+      "km": 14065,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Veículo limpo, sem avarias.",
       "locacaoId": "9"
@@ -1519,8 +1684,8 @@
     {
       "id": "18",
       "tipo": "DEVOLUCAO",
-      "data": "2026-07-14T08:00",
-      "km": 34701,
+      "data": "2026-07-19T09:00",
+      "km": 15351,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "9"
@@ -1529,16 +1694,16 @@
       "id": "19",
       "tipo": "RETIRADA",
       "data": "2026-07-18T15:00",
-      "km": 24693,
+      "km": 5482,
       "nivelCombustivel": "CHEIO",
-      "observacoes": "Pequeno risco no para-choque traseiro.",
+      "observacoes": "Pequeno risco na roda traseira esquerda.",
       "locacaoId": "10"
     },
     {
       "id": "20",
       "tipo": "DEVOLUCAO",
       "data": "2026-07-19T15:00",
-      "km": 24876,
+      "km": 5635,
       "nivelCombustivel": "3/4",
       "observacoes": "Devolvido com 3/4 do tanque.",
       "locacaoId": "10"
@@ -1546,8 +1711,8 @@
     {
       "id": "21",
       "tipo": "RETIRADA",
-      "data": "2026-07-22T09:00",
-      "km": 86157,
+      "data": "2026-07-23T08:00",
+      "km": 14988,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Pneus calibrados, tanque cheio.",
       "locacaoId": "11"
@@ -1555,8 +1720,8 @@
     {
       "id": "22",
       "tipo": "DEVOLUCAO",
-      "data": "2026-07-25T09:00",
-      "km": 86647,
+      "data": "2026-07-26T08:00",
+      "km": 15538,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "11"
@@ -1564,8 +1729,8 @@
     {
       "id": "23",
       "tipo": "RETIRADA",
-      "data": "2026-08-01T07:00",
-      "km": 31963,
+      "data": "2026-08-01T09:00",
+      "km": 4960,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Sem observações.",
       "locacaoId": "12"
@@ -1573,8 +1738,8 @@
     {
       "id": "24",
       "tipo": "DEVOLUCAO",
-      "data": "2026-08-11T07:00",
-      "km": 34210,
+      "data": "2026-08-04T09:00",
+      "km": 5427,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "12"
@@ -1582,8 +1747,8 @@
     {
       "id": "25",
       "tipo": "RETIRADA",
-      "data": "2026-08-06T08:00",
-      "km": 67066,
+      "data": "2026-08-08T10:00",
+      "km": 5111,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Veículo limpo, sem avarias.",
       "locacaoId": "13"
@@ -1591,8 +1756,8 @@
     {
       "id": "26",
       "tipo": "DEVOLUCAO",
-      "data": "2026-08-09T08:00",
-      "km": 67630,
+      "data": "2026-08-10T10:00",
+      "km": 5375,
       "nivelCombustivel": "3/4",
       "observacoes": "Devolvido com 3/4 do tanque.",
       "locacaoId": "13"
@@ -1600,17 +1765,17 @@
     {
       "id": "27",
       "tipo": "RETIRADA",
-      "data": "2026-08-12T08:00",
-      "km": 45929,
+      "data": "2026-08-12T07:00",
+      "km": 10536,
       "nivelCombustivel": "CHEIO",
-      "observacoes": "Pequeno risco no para-choque traseiro.",
+      "observacoes": "Pequeno risco na roda traseira esquerda.",
       "locacaoId": "14"
     },
     {
       "id": "28",
       "tipo": "DEVOLUCAO",
-      "data": "2026-08-17T08:00",
-      "km": 47060,
+      "data": "2026-08-18T07:00",
+      "km": 11647,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "14"
@@ -1619,7 +1784,7 @@
       "id": "29",
       "tipo": "RETIRADA",
       "data": "2026-08-20T10:00",
-      "km": 15722,
+      "km": 8657,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Pneus calibrados, tanque cheio.",
       "locacaoId": "15"
@@ -1627,8 +1792,8 @@
     {
       "id": "30",
       "tipo": "DEVOLUCAO",
-      "data": "2026-08-23T10:00",
-      "km": 16150,
+      "data": "2026-08-22T10:00",
+      "km": 9005,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "15"
@@ -1636,8 +1801,8 @@
     {
       "id": "31",
       "tipo": "RETIRADA",
-      "data": "2026-09-01T07:00",
-      "km": 40009,
+      "data": "2026-09-01T09:00",
+      "km": 13477,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Sem observações.",
       "locacaoId": "16"
@@ -1645,8 +1810,8 @@
     {
       "id": "32",
       "tipo": "DEVOLUCAO",
-      "data": "2026-09-07T07:00",
-      "km": 41344,
+      "data": "2026-09-05T09:00",
+      "km": 14212,
       "nivelCombustivel": "3/4",
       "observacoes": "Devolvido com 3/4 do tanque.",
       "locacaoId": "16"
@@ -1654,8 +1819,8 @@
     {
       "id": "33",
       "tipo": "RETIRADA",
-      "data": "2026-09-05T09:00",
-      "km": 189564,
+      "data": "2026-09-06T08:00",
+      "km": 15538,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Veículo limpo, sem avarias.",
       "locacaoId": "17"
@@ -1663,8 +1828,8 @@
     {
       "id": "34",
       "tipo": "DEVOLUCAO",
-      "data": "2026-09-09T09:00",
-      "km": 190256,
+      "data": "2026-09-08T08:00",
+      "km": 15950,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "17"
@@ -1673,16 +1838,16 @@
       "id": "35",
       "tipo": "RETIRADA",
       "data": "2026-09-12T16:00",
-      "km": 69758,
+      "km": 4599,
       "nivelCombustivel": "CHEIO",
-      "observacoes": "Pequeno risco no para-choque traseiro.",
+      "observacoes": "Pequeno risco na roda traseira esquerda.",
       "locacaoId": "18"
     },
     {
       "id": "36",
       "tipo": "DEVOLUCAO",
       "data": "2026-09-13T16:00",
-      "km": 69967,
+      "km": 4778,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "18"
@@ -1691,7 +1856,7 @@
       "id": "37",
       "tipo": "RETIRADA",
       "data": "2026-09-18T08:00",
-      "km": 76916,
+      "km": 9065,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Pneus calibrados, tanque cheio.",
       "locacaoId": "19"
@@ -1699,8 +1864,8 @@
     {
       "id": "38",
       "tipo": "DEVOLUCAO",
-      "data": "2026-09-21T08:00",
-      "km": 77432,
+      "data": "2026-09-23T08:00",
+      "km": 10001,
       "nivelCombustivel": "3/4",
       "observacoes": "Devolvido com 3/4 do tanque.",
       "locacaoId": "19"
@@ -1709,7 +1874,7 @@
       "id": "39",
       "tipo": "RETIRADA",
       "data": "2026-09-25T09:00",
-      "km": 76979,
+      "km": 5427,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Sem observações.",
       "locacaoId": "20"
@@ -1718,7 +1883,7 @@
       "id": "40",
       "tipo": "DEVOLUCAO",
       "data": "2026-09-27T09:00",
-      "km": 77372,
+      "km": 5780,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "20"
@@ -1727,7 +1892,7 @@
       "id": "41",
       "tipo": "RETIRADA",
       "data": "2026-10-03T10:00",
-      "km": 16926,
+      "km": 4579,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Veículo limpo, sem avarias.",
       "locacaoId": "21"
@@ -1735,8 +1900,8 @@
     {
       "id": "42",
       "tipo": "DEVOLUCAO",
-      "data": "2026-10-05T10:00",
-      "km": 17186,
+      "data": "2026-10-04T10:00",
+      "km": 4689,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "21"
@@ -1745,16 +1910,16 @@
       "id": "43",
       "tipo": "RETIRADA",
       "data": "2026-10-08T07:00",
-      "km": 59755,
+      "km": 9005,
       "nivelCombustivel": "CHEIO",
-      "observacoes": "Pequeno risco no para-choque traseiro.",
+      "observacoes": "Pequeno risco na roda traseira esquerda.",
       "locacaoId": "22"
     },
     {
       "id": "44",
       "tipo": "DEVOLUCAO",
-      "data": "2026-10-12T07:00",
-      "km": 60692,
+      "data": "2026-10-11T07:00",
+      "km": 9482,
       "nivelCombustivel": "3/4",
       "observacoes": "Devolvido com 3/4 do tanque.",
       "locacaoId": "22"
@@ -1763,7 +1928,7 @@
       "id": "45",
       "tipo": "RETIRADA",
       "data": "2026-10-15T08:00",
-      "km": 34701,
+      "km": 9193,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Pneus calibrados, tanque cheio.",
       "locacaoId": "23"
@@ -1771,8 +1936,8 @@
     {
       "id": "46",
       "tipo": "DEVOLUCAO",
-      "data": "2026-10-18T08:00",
-      "km": 35365,
+      "data": "2026-10-17T08:00",
+      "km": 9477,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "23"
@@ -1780,8 +1945,8 @@
     {
       "id": "47",
       "tipo": "RETIRADA",
-      "data": "2026-10-20T09:00",
-      "km": 87814,
+      "data": "2026-10-20T07:00",
+      "km": 10830,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Sem observações.",
       "locacaoId": "24"
@@ -1789,8 +1954,8 @@
     {
       "id": "48",
       "tipo": "DEVOLUCAO",
-      "data": "2026-10-25T09:00",
-      "km": 88655,
+      "data": "2026-10-24T07:00",
+      "km": 11591,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "24"
@@ -1799,7 +1964,7 @@
       "id": "49",
       "tipo": "RETIRADA",
       "data": "2026-10-28T11:00",
-      "km": 17659,
+      "km": 3256,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Veículo limpo, sem avarias.",
       "locacaoId": "25"
@@ -1807,8 +1972,8 @@
     {
       "id": "50",
       "tipo": "DEVOLUCAO",
-      "data": "2026-10-31T11:00",
-      "km": 18097,
+      "data": "2026-10-30T11:00",
+      "km": 3514,
       "nivelCombustivel": "3/4",
       "observacoes": "Devolvido com 3/4 do tanque.",
       "locacaoId": "25"
@@ -1817,16 +1982,16 @@
       "id": "51",
       "tipo": "RETIRADA",
       "data": "2026-11-02T08:00",
-      "km": 67630,
+      "km": 15950,
       "nivelCombustivel": "CHEIO",
-      "observacoes": "Pequeno risco no para-choque traseiro.",
+      "observacoes": "Pequeno risco na roda traseira esquerda.",
       "locacaoId": "26"
     },
     {
       "id": "52",
       "tipo": "DEVOLUCAO",
-      "data": "2026-11-06T08:00",
-      "km": 68295,
+      "data": "2026-11-05T08:00",
+      "km": 16515,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "26"
@@ -1834,8 +1999,8 @@
     {
       "id": "53",
       "tipo": "RETIRADA",
-      "data": "2026-11-08T07:00",
-      "km": 45196,
+      "data": "2026-11-08T10:00",
+      "km": 4726,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Pneus calibrados, tanque cheio.",
       "locacaoId": "27"
@@ -1844,7 +2009,7 @@
       "id": "54",
       "tipo": "RETIRADA",
       "data": "2026-11-12T09:00",
-      "km": 77372,
+      "km": 5375,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Sem observações.",
       "locacaoId": "28"
@@ -1852,8 +2017,8 @@
     {
       "id": "55",
       "tipo": "DEVOLUCAO",
-      "data": "2026-11-15T09:00",
-      "km": 77861,
+      "data": "2026-11-14T09:00",
+      "km": 5564,
       "nivelCombustivel": "3/4",
       "observacoes": "Devolvido com 3/4 do tanque.",
       "locacaoId": "28"
@@ -1862,7 +2027,7 @@
       "id": "56",
       "tipo": "RETIRADA",
       "data": "2026-11-18T09:00",
-      "km": 114032,
+      "km": 12300,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Veículo limpo, sem avarias.",
       "locacaoId": "29"
@@ -1870,8 +2035,8 @@
     {
       "id": "57",
       "tipo": "DEVOLUCAO",
-      "data": "2026-11-20T09:00",
-      "km": 114398,
+      "data": "2026-11-21T09:00",
+      "km": 12886,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Devolvido em perfeito estado.",
       "locacaoId": "29"
@@ -1880,16 +2045,16 @@
       "id": "58",
       "tipo": "RETIRADA",
       "data": "2026-11-26T08:00",
-      "km": 35365,
+      "km": 9482,
       "nivelCombustivel": "CHEIO",
-      "observacoes": "Pequeno risco no para-choque traseiro.",
+      "observacoes": "Pequeno risco na roda traseira esquerda.",
       "locacaoId": "30"
     },
     {
       "id": "59",
       "tipo": "RETIRADA",
       "data": "2026-11-28T10:00",
-      "km": 20077,
+      "km": 4312,
       "nivelCombustivel": "CHEIO",
       "observacoes": "Pneus calibrados, tanque cheio.",
       "locacaoId": "31"
@@ -1899,7 +2064,7 @@
     {
       "id": "1",
       "data": "2026-06-02T09:00",
-      "valor": 584.85,
+      "valor": 1548,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -1907,8 +2072,8 @@
     },
     {
       "id": "2",
-      "data": "2026-06-07T09:00",
-      "valor": 1364.65,
+      "data": "2026-06-06T09:00",
+      "valor": 3612,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -1916,8 +2081,8 @@
     },
     {
       "id": "3",
-      "data": "2026-06-05T08:00",
-      "valor": 107.91,
+      "data": "2026-06-06T10:00",
+      "valor": 1794,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -1925,8 +2090,8 @@
     },
     {
       "id": "4",
-      "data": "2026-06-08T08:00",
-      "valor": 251.79,
+      "data": "2026-06-08T10:00",
+      "valor": 4186,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -1934,8 +2099,8 @@
     },
     {
       "id": "5",
-      "data": "2026-06-10T10:00",
-      "valor": 143.88,
+      "data": "2026-06-11T09:00",
+      "valor": 1794,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -1943,8 +2108,8 @@
     },
     {
       "id": "6",
-      "data": "2026-06-14T10:00",
-      "valor": 335.72,
+      "data": "2026-06-13T09:00",
+      "valor": 4186,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -1952,8 +2117,8 @@
     },
     {
       "id": "7",
-      "data": "2026-06-14T14:00",
-      "valor": 894,
+      "data": "2026-06-15T14:00",
+      "valor": 1161,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -1961,8 +2126,8 @@
     },
     {
       "id": "8",
-      "data": "2026-06-16T14:00",
-      "valor": 2086,
+      "data": "2026-06-18T14:00",
+      "valor": 2709,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -1970,8 +2135,8 @@
     },
     {
       "id": "9",
-      "data": "2026-06-20T07:30",
-      "valor": 818.79,
+      "data": "2026-06-21T10:00",
+      "valor": 5394,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -1979,8 +2144,8 @@
     },
     {
       "id": "10",
-      "data": "2026-06-28T07:30",
-      "valor": 2300.41,
+      "data": "2026-06-23T10:00",
+      "valor": 12586,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -1988,8 +2153,8 @@
     },
     {
       "id": "11",
-      "data": "2026-06-25T09:00",
-      "valor": 701.82,
+      "data": "2026-06-26T08:00",
+      "valor": 1935,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -1997,8 +2162,8 @@
     },
     {
       "id": "12",
-      "data": "2026-07-01T09:00",
-      "valor": 1637.58,
+      "data": "2026-07-02T08:00",
+      "valor": 5805,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2006,8 +2171,8 @@
     },
     {
       "id": "13",
-      "data": "2026-07-01T08:00",
-      "valor": 179.85,
+      "data": "2026-07-02T09:00",
+      "valor": 1794,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2015,8 +2180,8 @@
     },
     {
       "id": "14",
-      "data": "2026-07-06T08:00",
-      "valor": 419.65,
+      "data": "2026-07-04T09:00",
+      "valor": 4186,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2024,8 +2189,8 @@
     },
     {
       "id": "15",
-      "data": "2026-07-04T09:00",
-      "valor": 71.94,
+      "data": "2026-07-07T08:00",
+      "valor": 2691,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2033,8 +2198,8 @@
     },
     {
       "id": "16",
-      "data": "2026-07-06T09:00",
-      "valor": 167.86,
+      "data": "2026-07-10T08:00",
+      "valor": 6279,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2042,8 +2207,8 @@
     },
     {
       "id": "17",
-      "data": "2026-07-10T08:00",
-      "valor": 467.88,
+      "data": "2026-07-12T09:00",
+      "valor": 2709,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2051,8 +2216,8 @@
     },
     {
       "id": "18",
-      "data": "2026-07-14T08:00",
-      "valor": 1091.72,
+      "data": "2026-07-19T09:00",
+      "valor": 6321,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2061,7 +2226,7 @@
     {
       "id": "19",
       "data": "2026-07-18T15:00",
-      "valor": 447,
+      "valor": 2697,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2070,7 +2235,7 @@
     {
       "id": "20",
       "data": "2026-07-19T15:00",
-      "valor": 1043,
+      "valor": 6293,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2078,8 +2243,8 @@
     },
     {
       "id": "21",
-      "data": "2026-07-22T09:00",
-      "valor": 107.91,
+      "data": "2026-07-23T08:00",
+      "valor": 1161,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2087,8 +2252,8 @@
     },
     {
       "id": "22",
-      "data": "2026-07-25T09:00",
-      "valor": 251.79,
+      "data": "2026-07-26T08:00",
+      "valor": 2709,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2096,8 +2261,8 @@
     },
     {
       "id": "23",
-      "data": "2026-08-01T07:00",
-      "valor": 1169.7,
+      "data": "2026-08-01T09:00",
+      "valor": 2691,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2105,8 +2270,8 @@
     },
     {
       "id": "24",
-      "data": "2026-08-11T07:00",
-      "valor": 2729.3,
+      "data": "2026-08-04T09:00",
+      "valor": 6279,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2114,8 +2279,8 @@
     },
     {
       "id": "25",
-      "data": "2026-08-06T08:00",
-      "valor": 71.94,
+      "data": "2026-08-08T10:00",
+      "valor": 5394,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2123,8 +2288,8 @@
     },
     {
       "id": "26",
-      "data": "2026-08-09T08:00",
-      "valor": 287.76,
+      "data": "2026-08-10T10:00",
+      "valor": 12586,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2132,8 +2297,8 @@
     },
     {
       "id": "27",
-      "data": "2026-08-12T08:00",
-      "valor": 584.85,
+      "data": "2026-08-12T07:00",
+      "valor": 2322,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2141,8 +2306,8 @@
     },
     {
       "id": "28",
-      "data": "2026-08-17T08:00",
-      "valor": 1364.65,
+      "data": "2026-08-18T07:00",
+      "valor": 5418,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2151,7 +2316,7 @@
     {
       "id": "29",
       "data": "2026-08-20T10:00",
-      "valor": 1341,
+      "valor": 1794,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2159,8 +2324,8 @@
     },
     {
       "id": "30",
-      "data": "2026-08-23T10:00",
-      "valor": 3129,
+      "data": "2026-08-22T10:00",
+      "valor": 4186,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2168,8 +2333,8 @@
     },
     {
       "id": "31",
-      "data": "2026-09-01T07:00",
-      "valor": 701.82,
+      "data": "2026-09-01T09:00",
+      "valor": 1548,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2177,8 +2342,8 @@
     },
     {
       "id": "32",
-      "data": "2026-09-07T07:00",
-      "valor": 1637.58,
+      "data": "2026-09-05T09:00",
+      "valor": 3612,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2186,8 +2351,8 @@
     },
     {
       "id": "33",
-      "data": "2026-09-05T09:00",
-      "valor": 143.88,
+      "data": "2026-09-06T08:00",
+      "valor": 774,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2195,8 +2360,8 @@
     },
     {
       "id": "34",
-      "data": "2026-09-09T09:00",
-      "valor": 335.72,
+      "data": "2026-09-08T08:00",
+      "valor": 1806,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2205,7 +2370,7 @@
     {
       "id": "35",
       "data": "2026-09-12T16:00",
-      "valor": 447,
+      "valor": 2697,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2214,7 +2379,7 @@
     {
       "id": "36",
       "data": "2026-09-13T16:00",
-      "valor": 1043,
+      "valor": 6293,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2223,7 +2388,7 @@
     {
       "id": "37",
       "data": "2026-09-18T08:00",
-      "valor": 107.91,
+      "valor": 1935,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2231,8 +2396,8 @@
     },
     {
       "id": "38",
-      "data": "2026-09-21T08:00",
-      "valor": 251.79,
+      "data": "2026-09-23T08:00",
+      "valor": 4515,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2241,7 +2406,7 @@
     {
       "id": "39",
       "data": "2026-09-25T09:00",
-      "valor": 71.94,
+      "valor": 1794,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2250,7 +2415,7 @@
     {
       "id": "40",
       "data": "2026-09-27T09:00",
-      "valor": 167.86,
+      "valor": 4186,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2259,7 +2424,7 @@
     {
       "id": "41",
       "data": "2026-10-03T10:00",
-      "valor": 894,
+      "valor": 2697,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2267,8 +2432,8 @@
     },
     {
       "id": "42",
-      "data": "2026-10-05T10:00",
-      "valor": 2086,
+      "data": "2026-10-04T10:00",
+      "valor": 6293,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2277,7 +2442,7 @@
     {
       "id": "43",
       "data": "2026-10-08T07:00",
-      "valor": 467.88,
+      "valor": 2691,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2285,8 +2450,8 @@
     },
     {
       "id": "44",
-      "data": "2026-10-12T07:00",
-      "valor": 1091.72,
+      "data": "2026-10-11T07:00",
+      "valor": 6279,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2295,7 +2460,7 @@
     {
       "id": "45",
       "data": "2026-10-15T08:00",
-      "valor": 350.91,
+      "valor": 1794,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2303,8 +2468,8 @@
     },
     {
       "id": "46",
-      "data": "2026-10-18T08:00",
-      "valor": 818.79,
+      "data": "2026-10-17T08:00",
+      "valor": 4186,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2312,8 +2477,8 @@
     },
     {
       "id": "47",
-      "data": "2026-10-20T09:00",
-      "valor": 179.85,
+      "data": "2026-10-20T07:00",
+      "valor": 1548,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2321,8 +2486,8 @@
     },
     {
       "id": "48",
-      "data": "2026-10-25T09:00",
-      "valor": 419.65,
+      "data": "2026-10-24T07:00",
+      "valor": 3612,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2331,7 +2496,7 @@
     {
       "id": "49",
       "data": "2026-10-28T11:00",
-      "valor": 1341,
+      "valor": 5394,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2339,8 +2504,8 @@
     },
     {
       "id": "50",
-      "data": "2026-10-31T11:00",
-      "valor": 3129,
+      "data": "2026-10-30T11:00",
+      "valor": 12586,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2349,7 +2514,7 @@
     {
       "id": "51",
       "data": "2026-11-02T08:00",
-      "valor": 143.88,
+      "valor": 1161,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2357,8 +2522,8 @@
     },
     {
       "id": "52",
-      "data": "2026-11-06T08:00",
-      "valor": 335.72,
+      "data": "2026-11-05T08:00",
+      "valor": 2709,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2367,7 +2532,7 @@
     {
       "id": "53",
       "data": "2026-11-12T09:00",
-      "valor": 107.91,
+      "valor": 5394,
       "forma": "CARTAO_DEBITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2375,8 +2540,8 @@
     },
     {
       "id": "54",
-      "data": "2026-11-15T09:00",
-      "valor": 251.79,
+      "data": "2026-11-14T09:00",
+      "valor": 12586,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2385,7 +2550,7 @@
     {
       "id": "55",
       "data": "2026-11-18T09:00",
-      "valor": 71.94,
+      "valor": 1161,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2393,8 +2558,8 @@
     },
     {
       "id": "56",
-      "data": "2026-11-20T09:00",
-      "valor": 167.86,
+      "data": "2026-11-21T09:00",
+      "valor": 2709,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "SALDO",
@@ -2403,7 +2568,7 @@
     {
       "id": "57",
       "data": "2026-11-26T08:00",
-      "valor": 818.79,
+      "valor": 4485,
       "forma": "CARTAO_CREDITO",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2412,7 +2577,7 @@
     {
       "id": "58",
       "data": "2026-11-28T10:00",
-      "valor": 1341,
+      "valor": 2691,
       "forma": "PIX",
       "status": "PAGO",
       "tipo": "CAUCAO",
@@ -2424,8 +2589,8 @@
       "id": "1",
       "numero": "NF-2026-00001",
       "serie": "1",
-      "dataEmissao": "2026-06-07",
-      "valor": 1949.5,
+      "dataEmissao": "2026-06-06",
+      "valor": 5160,
       "locacaoId": "1"
     },
     {
@@ -2433,63 +2598,63 @@
       "numero": "NF-2026-00002",
       "serie": "1",
       "dataEmissao": "2026-06-08",
-      "valor": 359.7,
+      "valor": 5980,
       "locacaoId": "2"
     },
     {
       "id": "3",
       "numero": "NF-2026-00003",
       "serie": "1",
-      "dataEmissao": "2026-06-14",
-      "valor": 479.6,
+      "dataEmissao": "2026-06-13",
+      "valor": 5980,
       "locacaoId": "3"
     },
     {
       "id": "4",
       "numero": "NF-2026-00004",
       "serie": "1",
-      "dataEmissao": "2026-06-16",
-      "valor": 2980,
+      "dataEmissao": "2026-06-18",
+      "valor": 3870,
       "locacaoId": "4"
     },
     {
       "id": "5",
       "numero": "NF-2026-00005",
       "serie": "1",
-      "dataEmissao": "2026-06-28",
-      "valor": 3119.2,
+      "dataEmissao": "2026-06-23",
+      "valor": 17980,
       "locacaoId": "5"
     },
     {
       "id": "6",
       "numero": "NF-2026-00006",
       "serie": "1",
-      "dataEmissao": "2026-07-01",
-      "valor": 2339.4,
+      "dataEmissao": "2026-07-02",
+      "valor": 7740,
       "locacaoId": "6"
     },
     {
       "id": "7",
       "numero": "NF-2026-00007",
       "serie": "1",
-      "dataEmissao": "2026-07-06",
-      "valor": 599.5,
+      "dataEmissao": "2026-07-04",
+      "valor": 5980,
       "locacaoId": "7"
     },
     {
       "id": "8",
       "numero": "NF-2026-00008",
       "serie": "1",
-      "dataEmissao": "2026-07-06",
-      "valor": 239.8,
+      "dataEmissao": "2026-07-10",
+      "valor": 8970,
       "locacaoId": "8"
     },
     {
       "id": "9",
       "numero": "NF-2026-00009",
       "serie": "1",
-      "dataEmissao": "2026-07-14",
-      "valor": 1559.6,
+      "dataEmissao": "2026-07-19",
+      "valor": 9030,
       "locacaoId": "9"
     },
     {
@@ -2497,63 +2662,63 @@
       "numero": "NF-2026-00010",
       "serie": "1",
       "dataEmissao": "2026-07-19",
-      "valor": 1490,
+      "valor": 8990,
       "locacaoId": "10"
     },
     {
       "id": "11",
       "numero": "NF-2026-00011",
       "serie": "1",
-      "dataEmissao": "2026-07-25",
-      "valor": 359.7,
+      "dataEmissao": "2026-07-26",
+      "valor": 3870,
       "locacaoId": "11"
     },
     {
       "id": "12",
       "numero": "NF-2026-00012",
       "serie": "1",
-      "dataEmissao": "2026-08-11",
-      "valor": 3899,
+      "dataEmissao": "2026-08-04",
+      "valor": 8970,
       "locacaoId": "12"
     },
     {
       "id": "13",
       "numero": "NF-2026-00013",
       "serie": "1",
-      "dataEmissao": "2026-08-09",
-      "valor": 359.7,
+      "dataEmissao": "2026-08-10",
+      "valor": 17980,
       "locacaoId": "13"
     },
     {
       "id": "14",
       "numero": "NF-2026-00014",
       "serie": "1",
-      "dataEmissao": "2026-08-17",
-      "valor": 1949.5,
+      "dataEmissao": "2026-08-18",
+      "valor": 7740,
       "locacaoId": "14"
     },
     {
       "id": "15",
       "numero": "NF-2026-00015",
       "serie": "1",
-      "dataEmissao": "2026-08-23",
-      "valor": 4470,
+      "dataEmissao": "2026-08-22",
+      "valor": 5980,
       "locacaoId": "15"
     },
     {
       "id": "16",
       "numero": "NF-2026-00016",
       "serie": "1",
-      "dataEmissao": "2026-09-07",
-      "valor": 2339.4,
+      "dataEmissao": "2026-09-05",
+      "valor": 5160,
       "locacaoId": "16"
     },
     {
       "id": "17",
       "numero": "NF-2026-00017",
       "serie": "1",
-      "dataEmissao": "2026-09-09",
-      "valor": 479.6,
+      "dataEmissao": "2026-09-08",
+      "valor": 2580,
       "locacaoId": "17"
     },
     {
@@ -2561,15 +2726,15 @@
       "numero": "NF-2026-00018",
       "serie": "1",
       "dataEmissao": "2026-09-13",
-      "valor": 1490,
+      "valor": 8990,
       "locacaoId": "18"
     },
     {
       "id": "19",
       "numero": "NF-2026-00019",
       "serie": "1",
-      "dataEmissao": "2026-09-21",
-      "valor": 359.7,
+      "dataEmissao": "2026-09-23",
+      "valor": 6450,
       "locacaoId": "19"
     },
     {
@@ -2577,55 +2742,55 @@
       "numero": "NF-2026-00020",
       "serie": "1",
       "dataEmissao": "2026-09-27",
-      "valor": 239.8,
+      "valor": 5980,
       "locacaoId": "20"
     },
     {
       "id": "21",
       "numero": "NF-2026-00021",
       "serie": "1",
-      "dataEmissao": "2026-10-05",
-      "valor": 2980,
+      "dataEmissao": "2026-10-04",
+      "valor": 8990,
       "locacaoId": "21"
     },
     {
       "id": "22",
       "numero": "NF-2026-00022",
       "serie": "1",
-      "dataEmissao": "2026-10-12",
-      "valor": 1559.6,
+      "dataEmissao": "2026-10-11",
+      "valor": 8970,
       "locacaoId": "22"
     },
     {
       "id": "23",
       "numero": "NF-2026-00023",
       "serie": "1",
-      "dataEmissao": "2026-10-18",
-      "valor": 1169.7,
+      "dataEmissao": "2026-10-17",
+      "valor": 5980,
       "locacaoId": "23"
     },
     {
       "id": "24",
       "numero": "NF-2026-00024",
       "serie": "1",
-      "dataEmissao": "2026-10-25",
-      "valor": 599.5,
+      "dataEmissao": "2026-10-24",
+      "valor": 5160,
       "locacaoId": "24"
     },
     {
       "id": "25",
       "numero": "NF-2026-00025",
       "serie": "1",
-      "dataEmissao": "2026-10-31",
-      "valor": 4470,
+      "dataEmissao": "2026-10-30",
+      "valor": 17980,
       "locacaoId": "25"
     },
     {
       "id": "26",
       "numero": "NF-2026-00026",
       "serie": "1",
-      "dataEmissao": "2026-11-06",
-      "valor": 479.6,
+      "dataEmissao": "2026-11-05",
+      "valor": 3870,
       "locacaoId": "26"
     }
   ]

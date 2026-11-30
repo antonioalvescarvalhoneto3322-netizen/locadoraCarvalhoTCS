@@ -63,7 +63,7 @@ export function ModeloForm() {
       >
         <div className="row">
           <div className="col-md-8">
-            <Input label="Nome" name="nome" value={dados.nome} onChange={(v) => form.alterar("nome", v)} placeholder="Ex.: Hilux SRX 2.8" error={form.erros.nome} required />
+            <Input label="Nome" name="nome" value={dados.nome} onChange={(v) => form.alterar("nome", v)} placeholder="Ex.: Cayenne" error={form.erros.nome} required />
           </div>
           <div className="col-md-4">
             <Input label="Ano do modelo" name="ano" type="number" value={dados.ano} onChange={(v) => form.alterar("ano", Number(v))} error={form.erros.ano} required />
@@ -89,7 +89,7 @@ export function ModeloForm() {
               name="imagemUrl"
               value={dados.imagemUrl}
               onChange={(v) => form.alterar("imagemUrl", v)}
-              placeholder="/carros/hilux.jpg ou https://..."
+              placeholder="/carros/porsche-cayenne.webp ou https://..."
               help="Coloque a foto em public/carros/ ou cole o link de uma imagem."
             />
           </div>

@@ -2,14 +2,14 @@
 
 **Aluno:** Antônio Alves de Carvalho Neto
 
-Aplicação web em **React + TypeScript** para gerenciar uma locadora de veículos: frota, clientes e todo o ciclo da locação, da retirada à devolução. A interface usa **Bootstrap** (tema escuro nas cores da marca: preto e amarelo) e consome uma API REST simulada com **JSON Server**.
+Aplicação web em **React + TypeScript** para gerenciar uma locadora de **carros de luxo**: frota, clientes e todo o ciclo da locação, da retirada à devolução. A interface usa **Bootstrap** (tema escuro nas cores da marca: preto e amarelo) e consome uma API REST simulada com **JSON Server**.
 
 ## Funcionalidades
 
 - **Frota por classe**: o cliente escolhe a classe e vê os carros dela.
-  - **Essencial**: populares até R$ 50 mil (Gol "Bola", Polo, Onix, Tracker, Siena, Corolla...)
-  - **Off-Road**: caminhonetes até R$ 700 mil (Hilux, Ranger, S10, Amarok, L200, RAM, F-150 Raptor...)
-  - **Prestige**: luxo até R$ 1,5 milhão (BMW 320i e M4, Porsche 911 e Cayenne, Mercedes, Volvo, Ferrari)
+  - **Executivo**: sedãs e SUVs de luxo (BMW X6 e X7, Mercedes E 300, S 580, GLE e GLS, Porsche Cayenne, Macan e Panamera, Volvo, GWM)
+  - **Esportivo**: alta performance (BMW M2, M3 e M4, Mercedes-AMG C 63, SL 63, GT 63, G 63 e GLC 43, Porsche 911)
+  - **Supercarro**: Ferrari (12Cilindri, 296, 812, Purosangue, Roma, SF90) e Lamborghini (Revuelto, Temerario, Urus SE)
 - **Foto, quilometragem e potência do motor** de cada carro.
 - **Ranking dos modelos mais alugados**, calculado a partir das locações.
 - **Animação 2D**: ao registrar uma locação, um carro amarelo com placa **CARVALHO** atravessa a pista com ronco de motor (sintetizado com a Web Audio API, sem arquivo de áudio).
@@ -93,4 +93,4 @@ locadora-veiculos/
 
 ## Créditos das imagens
 
-As fotos dos carros são ilustrativas e foram obtidas no [Wikimedia Commons](https://commons.wikimedia.org), sob licenças livres (Creative Commons). A autoria de cada foto está na página do arquivo correspondente no Wikimedia Commons. A logo e o carro 2D são da Locadora Carvalho.
+As fotos dos carros são ilustrativas e foram escolhidas pelo aluno. A logo e o carro 2D são da Locadora Carvalho.

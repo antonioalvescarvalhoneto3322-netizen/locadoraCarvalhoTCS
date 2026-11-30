@@ -9,6 +9,8 @@ import { categoriaService } from "../../service/categoriaService";
 
 const opcoesIcone = [
   { value: "car-front", label: "Carro" },
+  { value: "briefcase", label: "Maleta (executivo)" },
+  { value: "speedometer2", label: "Velocímetro (esportivo)" },
   { value: "truck-front", label: "Caminhonete" },
   { value: "gem", label: "Diamante (luxo)" },
   { value: "lightning-charge", label: "Raio (esportivo)" },
@@ -49,7 +51,7 @@ export function CategoriaForm() {
       >
         <div className="row">
           <div className="col-md-6">
-            <Input label="Nome" name="nome" value={dados.nome} onChange={(v) => form.alterar("nome", v)} placeholder="Ex.: Essencial" error={form.erros.nome} required />
+            <Input label="Nome" name="nome" value={dados.nome} onChange={(v) => form.alterar("nome", v)} placeholder="Ex.: Executivo" error={form.erros.nome} required />
           </div>
           <div className="col-md-3">
             <Input

@@ -91,7 +91,7 @@ export function VeiculoDetalhe() {
           <CarImage src={modelo?.imagemUrl} alt={`${marca?.nome ?? ""} ${modelo?.nome ?? ""}`} className="rounded-4 border border-warning border-opacity-50 shadow" />
           <p className="small text-secondary mt-2 mb-0">
             <i className="bi bi-camera me-1" aria-hidden="true" />
-            Foto ilustrativa do modelo (Wikimedia Commons).
+            Foto ilustrativa do modelo.
           </p>
         </div>
 
