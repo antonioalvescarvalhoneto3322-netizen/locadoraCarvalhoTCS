@@ -29,7 +29,12 @@ export function criarCrudService<T extends { id?: string }>(recurso: string): Cr
     excluir: async (id: string): Promise<void> => {
       await api.delete(`${url}/${id}`);
     },
-    filtrar: async (filtro: Partial<Record<keyof T, string>>): Promise<T[]> =>
-      (await api.get<T[]>(url, { params: filtro })).data,
+    // O filtro é feito aqui (e não com ?campo=valor) porque o JSON Server 1.x
+    // converte "1" em número e não encontra ids gravados como texto.
+    filtrar: async (filtro: Partial<Record<keyof T, string>>): Promise<T[]> => {
+      const todos = (await api.get<T[]>(url)).data;
+      const condicoes = Object.entries(filtro) as [keyof T, string][];
+      return todos.filter((item) => condicoes.every(([campo, valor]) => String(item[campo]) === valor));
+    },
   };
 }

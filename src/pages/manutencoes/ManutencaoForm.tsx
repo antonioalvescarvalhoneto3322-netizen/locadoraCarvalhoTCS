@@ -9,6 +9,7 @@ import { semErros, useFormulario, type Erros } from "../../hooks/useFormulario";
 import { manutencaoInicial, statusManutencaoLabel, type Manutencao, type StatusManutencao } from "../../models/Manutencao";
 import { frotaService } from "../../service/frotaService";
 import { manutencaoService } from "../../service/manutencaoService";
+import { hojeISO } from "../../utils/formatadores";
 
 const opcoesStatus = (Object.keys(statusManutencaoLabel) as StatusManutencao[]).map((s) => ({
   value: s,
@@ -19,7 +20,7 @@ export function ManutencaoForm() {
   const [params] = useSearchParams();
   const veiculoDaUrl = params.get("veiculo") ?? "";
   const form = useFormulario<Manutencao>({
-    inicial: { ...manutencaoInicial, veiculoId: veiculoDaUrl },
+    inicial: { ...manutencaoInicial, data: hojeISO(), veiculoId: veiculoDaUrl },
     buscar: manutencaoService.buscarPorId,
     voltarPara: veiculoDaUrl ? `/manutencoes?veiculo=${veiculoDaUrl}` : "/manutencoes",
   });

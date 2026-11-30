@@ -108,8 +108,8 @@ export function LocacaoDetalhe() {
     setProcessando(true);
     try {
       await acao();
-      setAviso({ type: "success", message: sucesso });
       await carregar();
+      setAviso({ type: "success", message: sucesso });
     } catch (e) {
       setAviso({ type: "warning", message: mensagemErro(e) });
     } finally {

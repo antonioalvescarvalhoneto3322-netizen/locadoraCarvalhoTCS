@@ -18,7 +18,7 @@ export function PageHeader({ title, subtitle, icon, actions }: PageHeaderProps) 
         </h1>
         {subtitle && <p className="text-secondary mb-0">{subtitle}</p>}
       </div>
-      {actions && <div className="d-flex flex-wrap gap-2">{actions}</div>}
+      {actions && <div className="d-flex flex-wrap align-items-center gap-2">{actions}</div>}
     </div>
   );
 }

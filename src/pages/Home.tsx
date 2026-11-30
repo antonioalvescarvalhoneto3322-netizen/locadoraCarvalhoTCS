@@ -54,7 +54,7 @@ export function Home() {
       {/* Hero */}
       <section className="row align-items-center g-4 py-4 py-lg-5">
         <div className="col-lg-6 text-center text-lg-start">
-          <img src={logo} alt="Locadora Carvalho" className="img-fluid mb-3" />
+          <img src={logo} alt="Locadora Carvalho" className="img-fluid mb-4" />
           <p className="lead text-secondary">
             Do popular econômico à Ferrari: escolha a classe, veja a potência de cada carro e saia dirigindo com confiança.
           </p>

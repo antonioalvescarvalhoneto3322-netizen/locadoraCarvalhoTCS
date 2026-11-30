@@ -42,7 +42,7 @@ export function Navbar() {
     <nav className="navbar navbar-expand-lg bg-black border-bottom border-warning border-2 sticky-top" data-bs-theme="dark">
       <div className="container">
         <Link to="/" className="navbar-brand py-0" onClick={fechar}>
-          <img src={logo} alt="Locadora Carvalho - Dirija com confiança" height={56} />
+          <img src={logo} alt="Locadora Carvalho - Dirija com confiança" height={48} />
         </Link>
 
         <button

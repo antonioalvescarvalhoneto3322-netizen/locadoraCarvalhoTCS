@@ -8,6 +8,7 @@ import type { NotaFiscal } from "../models/NotaFiscal";
 import type { Pagamento } from "../models/Pagamento";
 import type { Veiculo } from "../models/Veiculo";
 import type { NivelCombustivel, Vistoria } from "../models/Vistoria";
+import { hojeISO } from "../utils/formatadores";
 import { RegraNegocioError } from "./RegraNegocioError";
 import { categoriaService } from "./categoriaService";
 import { clienteService } from "./clienteService";
@@ -60,7 +61,6 @@ export interface LocacaoResumo {
   veiculoDescricao: string;
 }
 
-const hojeISO = (): string => new Date().toISOString().slice(0, 10);
 
 /** Gera um número sequencial único no formato PREFIXO-ANO-00001. */
 function proximoNumero(prefixo: string, existentes: string[]): string {

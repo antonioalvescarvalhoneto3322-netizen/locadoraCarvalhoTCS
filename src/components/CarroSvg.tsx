@@ -52,7 +52,7 @@ export function CarroSvg({
       <ellipse cx={205} cy={146} rx={185} ry={8} fill="#000" opacity={0.45} />
       {/* carroceria */}
       <path
-        d="M22 110 L22 93 Q24 80 42 76 L112 66 Q142 40 192 33 L252 33 Q288 36 318 62 L362 70 Q388 75 390 93 L390 110 Q390 117 382 117 L337 117 A34 34 0 0 0 269 117 L137 117 A34 34 0 0 0 69 117 L30 117 Q22 117 22 110 Z"
+        d="M22 110 L22 93 Q24 80 42 76 L112 66 Q150 46 196 41 L246 41 Q284 44 320 64 L362 70 Q388 75 390 93 L390 110 Q390 117 382 117 L337 117 A34 34 0 0 0 269 117 L137 117 A34 34 0 0 0 69 117 L30 117 Q22 117 22 110 Z"
         fill={cor}
         stroke="#1a1a1a"
         strokeWidth={2.5}
@@ -60,9 +60,9 @@ export function CarroSvg({
       {/* faixa lateral */}
       <path d="M60 98 L370 92" stroke="#1a1a1a" strokeWidth={5} strokeLinecap="round" />
       {/* janelas */}
-      <path d="M128 66 Q152 45 192 40 L229 40 L233 66 Z" fill="#141414" />
-      <path d="M241 40 L255 40 Q282 45 302 66 L245 66 Z" fill="#141414" />
-      <path d="M140 63 Q158 49 186 45" stroke="#ffffff" strokeOpacity={0.35} strokeWidth={3} fill="none" />
+      <path d="M134 66 Q158 50 196 47 L229 47 L232 66 Z" fill="#141414" />
+      <path d="M240 47 L248 47 Q278 50 300 66 L243 66 Z" fill="#141414" />
+      <path d="M146 63 Q164 53 190 51" stroke="#ffffff" strokeOpacity={0.35} strokeWidth={3} fill="none" />
       {/* maçaneta e retrovisor */}
       <rect x={210} y={74} width={18} height={4} rx={2} fill="#1a1a1a" />
       <path d="M300 64 L312 58 L316 66 Z" fill="#1a1a1a" />

@@ -10,7 +10,7 @@ export interface Manutencao {
 }
 
 export const manutencaoInicial: Manutencao = {
-  data: new Date().toISOString().slice(0, 10),
+  data: "",
   descricao: "",
   valor: 0,
   status: "EM_ANDAMENTO",
