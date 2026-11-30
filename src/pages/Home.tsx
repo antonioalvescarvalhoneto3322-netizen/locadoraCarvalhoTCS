@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import logo from "../assets/logo.png";
 import { Alert } from "../components/Alert";
 import { CarCard } from "../components/CarCard";
-import { CarroSvg } from "../components/CarroSvg";
+import { CarroCarvalho } from "../components/CarroCarvalho";
 import type { Categoria } from "../models/Categoria";
 import { mensagemErro } from "../service/api";
 import { categoriaService } from "../service/categoriaService";
@@ -56,7 +56,7 @@ export function Home() {
         <div className="col-lg-6 text-center text-lg-start">
           <img src={logo} alt="Locadora Carvalho" className="img-fluid mb-4" />
           <p className="lead text-secondary">
-            Do popular econômico à Ferrari: escolha a classe, veja a potência de cada carro e saia dirigindo com confiança.
+            Só carros de luxo: de SUVs executivos a Ferrari e Lamborghini. Escolha a classe, veja a potência de cada carro e saia dirigindo com confiança.
           </p>
           <div className="d-flex flex-column flex-sm-row gap-2 justify-content-center justify-content-lg-start">
             <Link to="/frota" className="btn btn-warning btn-lg fw-bold">
@@ -71,7 +71,7 @@ export function Home() {
         </div>
         <div className="col-lg-6">
           <div className="bg-dark border border-warning border-opacity-50 rounded-4 p-4">
-            <CarroSvg className="w-100" />
+            <CarroCarvalho className="w-100" />
           </div>
         </div>
       </section>
@@ -131,7 +131,11 @@ export function Home() {
           <div className="row row-cols-1 row-cols-md-3 g-4">
             {destaques.map((item) => (
               <div key={item.veiculo.id} className="col">
-                <CarCard item={item} />
+                {item.situacao === "DISPONIVEL" ? (
+                  <CarCard item={item} to={`/locacoes/nova?veiculo=${item.veiculo.id}`} cta="Alugar agora" />
+                ) : (
+                  <CarCard item={item} />
+                )}
               </div>
             ))}
           </div>

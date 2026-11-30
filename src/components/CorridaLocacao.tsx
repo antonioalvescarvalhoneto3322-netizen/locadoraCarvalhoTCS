@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { Button } from "./Button";
-import { CarroSvg } from "./CarroSvg";
+import { CarroCarvalhoSvg } from "./CarroCarvalho";
 import { tocarRoncoMotor } from "./motorSom";
 
 interface CorridaLocacaoProps {
@@ -143,8 +143,8 @@ export function CorridaLocacao({ show, message, onFinish }: CorridaLocacaoProps)
           {/* carro */}
           <g ref={carroRef}>
             <g ref={tremorRef}>
-              <g transform="translate(0, 150)">
-                <CarroSvg embutido rodaTraseiraRef={rodaTraseiraRef} rodaDianteiraRef={rodaDianteiraRef} />
+              <g transform="translate(0, 160) scale(0.42)">
+                <CarroCarvalhoSvg rodaTraseiraRef={rodaTraseiraRef} rodaDianteiraRef={rodaDianteiraRef} />
               </g>
             </g>
           </g>

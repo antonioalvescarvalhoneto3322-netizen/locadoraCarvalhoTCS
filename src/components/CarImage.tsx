@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { CarroSvg } from "./CarroSvg";
+import { CarroCarvalho } from "./CarroCarvalho";
 
 interface CarImageProps {
   src?: string;
@@ -9,7 +9,7 @@ interface CarImageProps {
   className?: string;
 }
 
-/** Foto do carro. Se não houver imagem (ou ela falhar), mostra o carro 2D amarelo. */
+/** Foto do carro. Se não houver imagem (ou ela falhar), mostra o carro de corrida da Carvalho. */
 export function CarImage({ src, alt, ratio = "16x9", className = "" }: CarImageProps) {
   const [falhou, setFalhou] = useState(false);
   const temImagem = Boolean(src) && !falhou;
@@ -20,7 +20,7 @@ export function CarImage({ src, alt, ratio = "16x9", className = "" }: CarImageP
         <img src={src} alt={alt} className="w-100 h-100 object-fit-cover" loading="lazy" onError={() => setFalhou(true)} />
       ) : (
         <div className="d-flex align-items-center justify-content-center p-3">
-          <CarroSvg className="w-100 h-100" />
+          <CarroCarvalho className="w-100" />
         </div>
       )}
     </div>
