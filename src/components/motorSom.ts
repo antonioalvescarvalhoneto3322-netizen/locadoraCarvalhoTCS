@@ -1,0 +1,105 @@
+/**
+ * Ronco de motor sintetizado com a Web Audio API (não precisa de arquivo de áudio).
+ * Simula a aceleração com três trocas de marcha.
+ * Retorna uma função para interromper o som antes do fim.
+ */
+export function tocarRoncoMotor(duracao = 3.6): () => void {
+  let ctx: AudioContext;
+  try {
+    ctx = new AudioContext();
+  } catch {
+    return () => undefined; // navegador sem suporte a áudio
+  }
+  void ctx.resume();
+  const t0 = ctx.currentTime + 0.05;
+  const fim = t0 + duracao;
+
+  // Distorção: deixa o som "sujo" como um escapamento esportivo.
+  const distorcao = ctx.createWaveShaper();
+  const n = 1024;
+  const curva = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const x = (i * 2) / n - 1;
+    curva[i] = ((Math.PI + 60) * x) / (Math.PI + 60 * Math.abs(x));
+  }
+  distorcao.curve = curva;
+
+  const filtro = ctx.createBiquadFilter();
+  filtro.type = "lowpass";
+  filtro.Q.value = 6;
+
+  const volume = ctx.createGain();
+  volume.gain.setValueAtTime(0, t0);
+  volume.gain.linearRampToValueAtTime(0.35, t0 + 0.08);
+  volume.gain.setValueAtTime(0.35, fim - 0.6);
+  volume.gain.linearRampToValueAtTime(0, fim);
+
+  distorcao.connect(filtro);
+  filtro.connect(volume);
+  volume.connect(ctx.destination);
+
+  // Três osciladores = som grave e encorpado do motor.
+  const osciladores: { osc: OscillatorNode; mult: number }[] = [
+    { osc: ctx.createOscillator(), mult: 1 },
+    { osc: ctx.createOscillator(), mult: 0.5 },
+    { osc: ctx.createOscillator(), mult: 2.01 },
+  ];
+  osciladores[0].osc.type = "sawtooth";
+  osciladores[1].osc.type = "square";
+  osciladores[2].osc.type = "sawtooth";
+
+  // Curva de rotação (Hz da explosão) ao longo do tempo: [segundos, frequência, troca brusca?]
+  const rotacao: [number, number, boolean][] = [
+    [0, 34, false],
+    [0.35, 38, false], // marcha lenta
+    [1.25, 135, false], // 1ª marcha
+    [1.33, 82, true], // troca
+    [2.25, 158, false], // 2ª marcha
+    [2.33, 104, true], // troca
+    [3.1, 172, false], // 3ª marcha
+    [duracao, 70, false], // tirando o pé
+  ];
+
+  for (const { osc, mult } of osciladores) {
+    const ganho = ctx.createGain();
+    ganho.gain.value = mult === 1 ? 0.6 : mult < 1 ? 0.5 : 0.18;
+    osc.connect(ganho);
+    ganho.connect(distorcao);
+    osc.frequency.setValueAtTime(rotacao[0][1] * mult, t0);
+    for (const [tempo, freq, brusca] of rotacao.slice(1)) {
+      if (brusca) osc.frequency.exponentialRampToValueAtTime(freq * mult, t0 + tempo);
+      else osc.frequency.linearRampToValueAtTime(freq * mult, t0 + tempo);
+    }
+    osc.start(t0);
+    osc.stop(fim + 0.05);
+  }
+
+  // O filtro "abre" junto com a rotação: mais agudo quando acelera.
+  filtro.frequency.setValueAtTime(rotacao[0][1] * 8, t0);
+  for (const [tempo, freq] of rotacao.slice(1)) {
+    filtro.frequency.linearRampToValueAtTime(freq * 9, t0 + tempo);
+  }
+
+  // Ruído de fundo (vento/escapamento).
+  const buffer = ctx.createBuffer(1, ctx.sampleRate * duracao, ctx.sampleRate);
+  const dados = buffer.getChannelData(0);
+  for (let i = 0; i < dados.length; i++) dados[i] = Math.random() * 2 - 1;
+  const ruido = ctx.createBufferSource();
+  ruido.buffer = buffer;
+  const filtroRuido = ctx.createBiquadFilter();
+  filtroRuido.type = "bandpass";
+  filtroRuido.frequency.value = 500;
+  const ganhoRuido = ctx.createGain();
+  ganhoRuido.gain.value = 0.05;
+  ruido.connect(filtroRuido);
+  filtroRuido.connect(ganhoRuido);
+  ganhoRuido.connect(volume);
+  ruido.start(t0);
+
+  const encerrar = window.setTimeout(() => void ctx.close(), (duracao + 0.3) * 1000);
+
+  return () => {
+    window.clearTimeout(encerrar);
+    void ctx.close();
+  };
+}
