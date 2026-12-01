@@ -4,7 +4,7 @@ interface PageHeaderProps {
   title: string;
   subtitle?: string;
   icon?: string;
-  /** Botões à direita do título. */
+  /** Botões que ficam do lado direito do título, como "Nova marca". */
   actions?: ReactNode;
 }
 

@@ -5,7 +5,8 @@ const crud = criarCrudService<Cliente>("clientes");
 
 export const clienteService = {
   ...crud,
-  /** RF06: CPF e CNH não podem se repetir. */
+  /** RF06: confere se o CPF ou a CNH já são de outro cliente.
+   * O próprio cliente é ignorado, senão a edição sempre daria erro. */
   async validarUnicidade(cliente: Cliente): Promise<{ cpf?: string; cnh?: string }> {
     const outros = (await crud.listar()).filter((c) => c.id !== cliente.id);
     const erros: { cpf?: string; cnh?: string } = {};

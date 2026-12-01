@@ -3,25 +3,26 @@ import { Button } from "./Button";
 
 export interface TableColumn<T> {
   header: string;
-  /** Como exibir a célula desta coluna para um item. */
+  /** Recebe a linha e diz o que aparece nesta coluna. É aqui que cada tela decide o conteúdo. */
   render: (item: T) => ReactNode;
-  /** Classes extras da célula (ex.: "text-end", "d-none d-md-table-cell"). */
+  /** Classes extras pra coluna. Ex.: "d-none d-md-table-cell" esconde a coluna no celular. */
   className?: string;
 }
 
 interface TableProps<T> {
   columns: TableColumn<T>[];
   data: T[];
-  /** Identificador único de cada linha. */
+  /** Diz qual é o id de cada linha. O React precisa disso pra saber qual linha mudou. */
   getKey: (item: T) => string;
   onEdit?: (item: T) => void;
   onDelete?: (item: T) => void;
-  /** Ações adicionais por linha (ex.: botão "Detalhes"). */
+  /** Botões extras em cada linha, além de Editar e Excluir (ex.: "Detalhes"). */
   extraActions?: (item: T) => ReactNode;
   emptyMessage?: string;
 }
 
-/** Tabela genérica: funciona com qualquer entidade (Table<Marca>, Table<Veiculo>...). */
+/** A tabela que serve pra qualquer coisa: Table<Marca>, Table<Veiculo>, Table<Cliente>...
+ * Ela não sabe o que é uma marca. Só recebe a lista e as colunas, e cada coluna diz o que mostrar. */
 export function Table<T>({
   columns,
   data,

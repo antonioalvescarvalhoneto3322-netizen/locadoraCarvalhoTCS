@@ -11,7 +11,8 @@ import { marcaService } from "./marcaService";
 import { modeloService } from "./modeloService";
 import { veiculoService } from "./veiculoService";
 
-/** Veículo com todos os dados relacionados, pronto para exibir na tela. */
+/** O veículo já "montado": junto com o modelo, a marca, a classe e a situação.
+ * No db.json essas informações ficam separadas; aqui elas chegam prontas pra tela. */
 export interface VeiculoCompleto {
   veiculo: Veiculo;
   modelo?: Modelo;
@@ -20,20 +21,22 @@ export interface VeiculoCompleto {
   situacao: SituacaoVeiculo;
 }
 
-/** Item do ranking de modelos mais alugados. */
+/** Uma posição do ranking dos mais alugados. */
 export interface ModeloRanking {
   modelo: Modelo;
   marca?: Marca;
   categoria?: Categoria;
   totalLocacoes: number;
   receita: number;
-  /** Um veículo deste modelo que está disponível agora (para ir direto à locação). */
+  /** Um carro desse modelo que está livre agora (o clique no ranking leva pra alugar ele). */
   veiculoDisponivelId?: string;
-  /** Qualquer veículo deste modelo (para abrir os detalhes quando nenhum está disponível). */
+  /** Qualquer carro desse modelo, pra abrir os detalhes quando nenhum está livre. */
   veiculoId?: string;
 }
 
-/** RF16: locado se tem locação ABERTA; em manutenção se tem manutenção EM_ANDAMENTO. */
+/** RF16: descobre a situação do carro olhando as locações e as manutenções.
+ * A situação não fica salva em lugar nenhum: é calculada na hora. Assim nunca fica
+ * desatualizada (ex.: finalizou a locação, o carro já volta a aparecer como disponível). */
 export function calcularSituacao(
   veiculoId: string,
   locacoes: Locacao[],
@@ -51,7 +54,8 @@ function porId<T extends { id?: string }>(lista: T[]): Map<string, T> {
 }
 
 export const frotaService = {
-  /** Lista todos os veículos com modelo, marca, categoria e situação. */
+  /** Busca a frota inteira já "montada". As 6 buscas na API são feitas ao mesmo tempo
+   * (Promise.all), o que é bem mais rápido do que uma depois da outra. */
   async listarVeiculosCompletos(): Promise<VeiculoCompleto[]> {
     const [veiculos, modelos, marcas, categorias, locacoes, manutencoes] = await Promise.all([
       veiculoService.listar(),
@@ -82,7 +86,8 @@ export const frotaService = {
     return todos.find((v) => v.veiculo.id === id);
   },
 
-  /** Ranking dos modelos mais alugados (locações canceladas não contam). */
+  /** Monta o ranking: conta quantas vezes cada modelo foi alugado e quanto rendeu.
+   * Locação cancelada não entra na conta. Empate é decidido pela receita. */
   async rankingMaisAlugados(): Promise<ModeloRanking[]> {
     const [veiculos, modelos, marcas, categorias, locacoes, manutencoes] = await Promise.all([
       veiculoService.listar(),

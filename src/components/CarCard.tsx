@@ -6,13 +6,13 @@ import { StatusBadge } from "./StatusBadge";
 
 interface CarCardProps {
   item: VeiculoCompleto;
-  /** Para onde o card leva (padrão: detalhes do veículo). */
+  /** Pra onde o card leva quando clicado. Se não passar nada, abre os detalhes do carro. */
   to?: string;
-  /** Texto do rodapé (padrão: "Ver potência e detalhes"). */
+  /** Texto do rodapé do card. O padrão é "Ver potência e detalhes". */
   cta?: string;
 }
 
-/** Card de um veículo na vitrine da frota. Ao clicar, abre os detalhes. */
+/** O card de cada carro na vitrine: foto, marca, modelo, km rodados e o preço da diária. */
 export function CarCard({ item, to, cta = "Ver potência e detalhes" }: CarCardProps) {
   const { veiculo, modelo, marca, categoria, situacao } = item;
 

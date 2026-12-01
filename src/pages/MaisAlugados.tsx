@@ -11,7 +11,8 @@ import { categoriaService } from "../service/categoriaService";
 import { frotaService, type ModeloRanking } from "../service/frotaService";
 import { formatarMoeda } from "../utils/formatadores";
 
-/** Vai direto para a locação se houver um carro disponível; senão, abre os detalhes. */
+/** Pra onde o clique leva: se tem um carro desse modelo livre, vai direto pra locação.
+ * Se todos estiverem locados ou na oficina, abre os detalhes do carro. */
 function destino(r: ModeloRanking): string {
   return r.veiculoDisponivelId ? `/locacoes/nova?veiculo=${r.veiculoDisponivelId}` : `/frota/${r.veiculoId ?? ""}`;
 }
@@ -58,7 +59,7 @@ export function MaisAlugados() {
         <p className="text-secondary">Ainda não há locações para esta classe.</p>
       ) : (
         <>
-          {/* Pódio */}
+          {/* O pódio: o 1º lugar fica no meio, como num pódio de verdade */}
           <div className="row g-4 mb-4">
             {podio.map((r, i) => (
               <div key={r.modelo.id} className={`col-md-4 ${i === 0 ? "order-md-2" : i === 1 ? "order-md-1" : "order-md-3"}`}>
@@ -97,7 +98,7 @@ export function MaisAlugados() {
             ))}
           </div>
 
-          {/* Demais posições */}
+          {/* Do 4º lugar em diante, numa lista com barrinha de progresso */}
           {restante.length > 0 && (
             <div className="list-group">
               {restante.map((r, i) => (

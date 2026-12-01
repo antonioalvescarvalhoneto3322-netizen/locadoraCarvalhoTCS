@@ -15,7 +15,7 @@ import { locacaoService } from "../../service/locacaoService";
 import { manutencaoService } from "../../service/manutencaoService";
 import { formatarData, formatarKm, formatarMoeda, formatarNumero } from "../../utils/formatadores";
 
-const POTENCIA_MAXIMA = 600; // referência para a barra de potência
+const POTENCIA_MAXIMA = 600; // a barra de potência fica cheia em 600 cv (acima disso, fica no máximo)
 
 const colunasManutencao: TableColumn<Manutencao>[] = [
   { header: "Data", render: (m) => formatarData(m.data), className: "text-nowrap" },
@@ -106,7 +106,7 @@ export function VeiculoDetalhe() {
           <div className="text-warning text-uppercase fw-semibold">{marca?.nome}</div>
           <h1 className="display-6 fw-bold mb-3">{modelo?.nome}</h1>
 
-          {/* Potência do motor */}
+          {/* O destaque da página: a potência do motor */}
           <div className="border border-warning rounded-4 p-3 mb-3 bg-black">
             <div className="d-flex justify-content-between align-items-end">
               <div>

@@ -19,7 +19,7 @@ export function VeiculoForm() {
   const { dados } = form;
   const [modelos, setModelos] = useState<SelectOption[]>([]);
 
-  // RF04: o modelo é escolhido em um select.
+  // RF04: carregamos os modelos pro select, já com a marca na frente (ex.: "BMW M2 Coupé").
   useEffect(() => {
     Promise.all([modeloService.listar(), marcaService.listar()])
       .then(([listaModelos, marcas]) =>
@@ -45,7 +45,8 @@ export function VeiculoForm() {
     if (!veiculo.cor) erros.cor = "Selecione a cor.";
     if (veiculo.kmRodado < 0) erros.kmRodado = "A quilometragem não pode ser negativa.";
 
-    // RF04: placa e chassi não podem se repetir.
+    // RF04: só depois que os campos estão ok perguntamos à API se a placa
+    // ou o chassi já são de outro carro.
     if (semErros(erros)) {
       try {
         Object.assign(erros, await veiculoService.validarUnicidade(veiculo));

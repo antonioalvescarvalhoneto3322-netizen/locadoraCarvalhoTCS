@@ -17,7 +17,8 @@ export function ModeloForm() {
   const [marcas, setMarcas] = useState<SelectOption[]>([]);
   const [categorias, setCategorias] = useState<SelectOption[]>([]);
 
-  // RF03: marca e categoria escolhidas em campos select.
+  // RF03: carregamos as marcas e as classes pra pessoa escolher nos selects,
+  // em vez de ter que digitar o id.
   useEffect(() => {
     Promise.all([marcaService.listar(), categoriaService.listar()])
       .then(([listaMarcas, listaCategorias]) => {

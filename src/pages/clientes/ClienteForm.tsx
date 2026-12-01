@@ -5,7 +5,7 @@ import { semErros, useFormulario, type Erros } from "../../hooks/useFormulario";
 import { clienteInicial, somenteDigitos, type Cliente } from "../../models/Cliente";
 import { clienteService } from "../../service/clienteService";
 
-/** Aplica a máscara 000.000.000-00 enquanto o usuário digita. */
+/** Vai colocando os pontos e o traço do CPF (000.000.000-00) enquanto a pessoa digita. */
 function mascaraCpf(valor: string): string {
   return somenteDigitos(valor)
     .slice(0, 11)
@@ -26,7 +26,8 @@ export function ClienteForm() {
     if (!dados.validadeCnh) erros.validadeCnh = "Informe a validade da CNH.";
     if (dados.email && !/^\S+@\S+\.\S+$/.test(dados.email)) erros.email = "E-mail inválido.";
 
-    // RF06: CPF e CNH não podem se repetir.
+    // RF06: só depois que os campos estão ok perguntamos à API se o CPF ou a CNH
+    // já são de outro cliente (não faz sentido consultar com o CPF incompleto).
     if (semErros(erros)) {
       try {
         Object.assign(erros, await clienteService.validarUnicidade(dados));

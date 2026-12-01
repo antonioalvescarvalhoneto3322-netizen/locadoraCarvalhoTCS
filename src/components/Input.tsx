@@ -11,9 +11,9 @@ interface InputProps {
   min?: string | number;
   max?: string | number;
   step?: string | number;
-  /** Texto de ajuda exibido abaixo do campo. */
+  /** Uma dica que aparece embaixo do campo (some quando aparece um erro). */
   help?: string;
-  /** Ícone (bootstrap-icons) exibido à esquerda do campo. */
+  /** Ícone que aparece grudado no lado esquerdo do campo. */
   icon?: string;
 }
 
@@ -33,8 +33,9 @@ export function Input({
   help,
   icon,
 }: InputProps) {
-  // Em campos numéricos, o zero aparece vazio (com "0" de dica). Assim o usuário
-  // apaga e digita normalmente, sem o zero "grudado" na frente (ex.: 020000).
+  // Em campo de número, quando o valor é zero a gente mostra o campo vazio
+  // (o "0" fica só de dica, em cinza). Antes o zero ficava preso no campo:
+  // a pessoa digitava 20000 e aparecia 020000.
   const numerico = type === "number";
   const exibido = numerico && value === 0 ? "" : value;
 

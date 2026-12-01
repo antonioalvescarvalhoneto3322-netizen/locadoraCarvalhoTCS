@@ -62,7 +62,7 @@ export function LocacaoForm() {
   const alterar = <K extends keyof NovaLocacaoDados>(campo: K, valor: NovaLocacaoDados[K]) =>
     setDados((atual) => ({ ...atual, [campo]: valor }));
 
-  // RF07: só aparecem veículos disponíveis (RN01).
+  // RF07 e RN01: na lista só aparecem carros livres. Locado ou na oficina não entra.
   const disponiveis = useMemo(
     () =>
       frota
@@ -75,8 +75,8 @@ export function LocacaoForm() {
   const cliente = clientes.find((c) => c.id === dados.clienteId);
   const diaria = selecionado?.categoria?.valorLocacao ?? 0;
   const diarias = calcularDiarias(dados.dataRetirada, dados.dataDevolucaoPrevista);
-  const valorPrevisto = calcularValorLocacao(dados.dataRetirada, dados.dataDevolucaoPrevista, diaria); // RF08
-  const dataInvalida = Boolean(dados.dataRetirada && dados.dataDevolucaoPrevista) && diarias === 0; // RN02
+  const valorPrevisto = calcularValorLocacao(dados.dataRetirada, dados.dataDevolucaoPrevista, diaria); // RF08: recalculado a cada mudança de carro ou de data
+  const dataInvalida = Boolean(dados.dataRetirada && dados.dataDevolucaoPrevista) && diarias === 0; // RN02: devolução antes da retirada dá 0 diárias
 
   const registrar = async () => {
     setErro("");
@@ -115,7 +115,7 @@ export function LocacaoForm() {
               options={clientes.map((c) => ({
                 value: c.id ?? "",
                 label: cnhVencida(c) ? `${c.nome} — CNH vencida` : c.nome,
-                disabled: cnhVencida(c), // RN03
+                disabled: cnhVencida(c), // RN03: CNH vencida aparece na lista, mas não dá pra escolher
               }))}
               onChange={(v) => alterar("clienteId", v)}
               required

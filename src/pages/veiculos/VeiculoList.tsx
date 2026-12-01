@@ -15,7 +15,8 @@ import { frotaService, type VeiculoCompleto } from "../../service/frotaService";
 import { veiculoService } from "../../service/veiculoService";
 import { formatarKm } from "../../utils/formatadores";
 
-/** Linha da tabela: o veículo completo com id no primeiro nível. */
+/** Cada linha da tabela é o veículo completo (com modelo, marca e situação).
+ * O id fica "por fora" porque o useCrudList precisa dele pra excluir. */
 interface VeiculoLinha extends VeiculoCompleto {
   id: string;
 }

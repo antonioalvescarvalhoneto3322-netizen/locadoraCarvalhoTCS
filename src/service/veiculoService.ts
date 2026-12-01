@@ -5,7 +5,9 @@ const crud = criarCrudService<Veiculo>("veiculos");
 
 export const veiculoService = {
   ...crud,
-  /** RF04: placa e chassi não podem se repetir. Retorna a mensagem de erro ou null. */
+  /** RF04: confere se a placa ou o chassi já são de outro carro.
+   * Devolve os erros encontrados (ou um objeto vazio, se estiver tudo certo).
+   * O próprio carro é ignorado, senão a edição sempre daria erro. */
   async validarUnicidade(veiculo: Veiculo): Promise<{ placa?: string; chassi?: string }> {
     const todos = await crud.listar();
     const outros = todos.filter((v) => v.id !== veiculo.id);

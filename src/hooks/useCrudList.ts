@@ -3,7 +3,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 import type { AlertType } from "../components/Alert";
 import { mensagemErro } from "../service/api";
 
-/** Estado enviado pelo formulário ao voltar para a listagem (mensagem de sucesso). */
+/** O recado que o formulário manda pra listagem quando salva (ex.: "Marca salva com sucesso"). */
 export interface EstadoNavegacao {
   sucesso?: string;
 }
@@ -16,15 +16,16 @@ export interface Aviso {
 interface UseCrudListOptions<T> {
   carregar: () => Promise<T[]>;
   excluir: (id: string) => Promise<void>;
-  /** RN06: lança erro se o registro tiver dependentes. */
+  /** Confere a RN06 antes de excluir: se o registro tiver "filhos", dá erro e não exclui. */
   verificarDependencias?: (id: string) => Promise<void>;
-  /** Texto usado nas mensagens (ex.: a marca "Ford"). */
+  /** Como chamar o registro nas mensagens (ex.: Marca "BMW"). */
   descrever: (item: T) => string;
 }
 
 /**
- * Lógica comum das telas de listagem: carregar dados, mensagens
- * e exclusão com confirmação (respeitando a RN06).
+ * Todas as telas de listagem fazem as mesmas coisas: carregam a lista,
+ * mostram mensagens e excluem pedindo confirmação. Em vez de repetir isso
+ * em cada tela, juntamos tudo aqui e cada tela só diz QUAL service usar.
  */
 export function useCrudList<T extends { id?: string }>(options: UseCrudListOptions<T>) {
   const location = useLocation();
@@ -55,7 +56,8 @@ export function useCrudList<T extends { id?: string }>(options: UseCrudListOptio
 
   useEffect(() => {
     void recarregar();
-    // Limpa a mensagem do histórico para não reaparecer ao atualizar a página.
+    // Depois de mostrar a mensagem de sucesso, apagamos ela do histórico.
+    // Senão, ao apertar F5, o "salvo com sucesso" apareceria de novo.
     if (estado?.sucesso) navigate(location.pathname, { replace: true, state: null });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [recarregar]);

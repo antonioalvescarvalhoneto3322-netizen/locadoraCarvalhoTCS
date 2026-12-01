@@ -49,7 +49,7 @@ export function ManutencaoList() {
     { header: "Status", render: (m) => <StatusBadge status={m.status} /> },
   ];
 
-  // RF05: histórico de manutenções por veículo.
+  // RF05: se um veículo foi escolhido, mostramos só o histórico dele.
   const filtradas = lista.itens.filter((m) => !veiculoId || m.veiculoId === veiculoId);
   const total = filtradas.reduce((soma, m) => soma + m.valor, 0);
 

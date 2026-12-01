@@ -117,7 +117,7 @@ export function LocacaoDetalhe() {
     }
   };
 
-  // RF12: vários pagamentos por locação.
+  // RF12: uma locação pode ter vários pagamentos (caução, parcelas, saldo...).
   const adicionarPagamento = async () => {
     if (!(novoPagamento.valor > 0)) {
       setAviso({ type: "warning", message: "Informe um valor de pagamento maior que zero." });
@@ -151,7 +151,7 @@ export function LocacaoDetalhe() {
       {aviso && <Alert {...aviso} onClose={() => setAviso(null)} />}
 
       <div className="row g-4">
-        {/* Resumo financeiro */}
+        {/* As quatro caixinhas do topo: total, pago, saldo e km rodados */}
         <div className="col-12">
           <div className="row g-3 text-center">
             {[

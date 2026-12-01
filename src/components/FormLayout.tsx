@@ -16,7 +16,8 @@ interface FormLayoutProps {
   submitLabel?: string;
 }
 
-/** Card padrão dos formulários de cadastro, com os botões Cancelar e Salvar. */
+/** A "moldura" de todos os formulários de cadastro: o card, os botões Cancelar e Salvar
+ * e o envio do formulário. Assim cada tela só se preocupa com os próprios campos. */
 export function FormLayout({
   title,
   icon,

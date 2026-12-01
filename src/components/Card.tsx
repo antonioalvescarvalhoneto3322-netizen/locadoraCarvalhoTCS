@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 interface CardProps {
   title: string;
   children: ReactNode;
-  /** Ícone do bootstrap-icons ao lado do título. */
+  /** Ícone que aparece do lado do título. */
   icon?: string;
-  /** Conteúdo à direita do título (ex.: um botão ou badge). */
+  /** Algo pra colocar no canto direito do cabeçalho, tipo um botão ou uma etiqueta. */
   headerRight?: ReactNode;
   footer?: ReactNode;
   className?: string;

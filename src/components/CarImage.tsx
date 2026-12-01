@@ -4,12 +4,13 @@ import { CarroCarvalho } from "./CarroCarvalho";
 interface CarImageProps {
   src?: string;
   alt: string;
-  /** Proporção da imagem (classes "ratio" do Bootstrap). */
+  /** Formato da moldura da foto (usa as classes "ratio" do Bootstrap). */
   ratio?: "16x9" | "4x3" | "21x9";
   className?: string;
 }
 
-/** Foto do carro. Se não houver imagem (ou ela falhar), mostra o carro de corrida da Carvalho. */
+/** Mostra a foto do carro. Se o modelo não tiver foto, ou se ela não carregar,
+ * entra o nosso carro de corrida no lugar, pra não ficar um buraco na tela. */
 export function CarImage({ src, alt, ratio = "16x9", className = "" }: CarImageProps) {
   const [falhou, setFalhou] = useState(false);
   const temImagem = Boolean(src) && !falhou;

@@ -19,14 +19,14 @@ interface ButtonProps {
   type?: "button" | "submit";
   disabled?: boolean;
   onClick?: () => void;
-  /** Nome de um ícone do bootstrap-icons (ex.: "plus-lg"). */
+  /** Nome do ícone do bootstrap-icons que aparece antes do texto (ex.: "plus-lg"). */
   icon?: string;
   size?: "sm" | "lg";
-  /** Ocupa toda a largura do container. */
+  /** Faz o botão esticar e ocupar a largura toda. */
   block?: boolean;
-  /** Mostra um spinner (ex.: enquanto salva). */
+  /** Enquanto for true, mostra a rodinha girando e trava o botão (bom pra quando está salvando). */
   loading?: boolean;
-  /** Mostra só o ícone; o label vira o texto de acessibilidade. */
+  /** Mostra só o ícone. O label não some: vira a dica que aparece ao passar o mouse e o texto lido por leitores de tela. */
   iconOnly?: boolean;
 }
 

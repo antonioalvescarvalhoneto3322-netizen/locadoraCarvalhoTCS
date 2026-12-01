@@ -12,7 +12,8 @@ interface ModalProps {
   loading?: boolean;
 }
 
-/** Modal do Bootstrap controlado pelo React (usado para confirmar exclusões). */
+/** A janelinha de confirmação ("Deseja realmente excluir?").
+ * Usa o visual do Bootstrap, mas quem abre e fecha é o React, pela prop show. */
 export function Modal({
   show,
   title,

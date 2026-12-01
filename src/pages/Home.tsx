@@ -51,7 +51,7 @@ export function Home() {
     <>
       {erro && <Alert type="danger" message={erro} />}
 
-      {/* Hero */}
+      {/* Topo da página: logo, frase de apresentação e o carro de corrida */}
       <section className="row align-items-center g-4 py-4 py-lg-5">
         <div className="col-lg-6 text-center text-lg-start">
           <img src={logo} alt="Locadora Carvalho" className="img-fluid mb-4" />
@@ -76,7 +76,7 @@ export function Home() {
         </div>
       </section>
 
-      {/* Indicadores */}
+      {/* Os números da frota: total, disponíveis, locados e clientes */}
       <section className="row g-3 mb-5">
         {indicadores.map((i) => (
           <div key={i.rotulo} className="col-6 col-md-3">
@@ -89,7 +89,7 @@ export function Home() {
         ))}
       </section>
 
-      {/* Classes */}
+      {/* As três classes, cada uma levando pra frota já filtrada */}
       <section className="mb-5">
         <h2 className="h4 fw-bold mb-3">
           <i className="bi bi-layers text-warning me-2" aria-hidden="true" />
@@ -116,7 +116,7 @@ export function Home() {
         </div>
       </section>
 
-      {/* Mais alugados */}
+      {/* Os 3 mais alugados: clicando, já vai pra tela de alugar */}
       {destaques.length > 0 && (
         <section className="mb-4">
           <div className="d-flex justify-content-between align-items-center mb-3">

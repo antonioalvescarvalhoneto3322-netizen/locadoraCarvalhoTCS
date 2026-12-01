@@ -58,7 +58,8 @@ export function LocacaoList() {
       .catch(() => setClientes([]));
   }, []);
 
-  // RF14: filtro por status e por cliente.
+  // RF14: toda vez que o status ou o cliente do filtro muda, buscamos a lista de novo.
+  // Os filtros ficam na URL, então o F5 não perde o que você escolheu.
   useEffect(() => {
     locacaoProcessoService
       .listarResumo({ status: status || undefined, clienteId: clienteId || undefined })

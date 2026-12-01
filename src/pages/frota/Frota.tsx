@@ -61,7 +61,7 @@ export function Frota() {
       <PageHeader title="Nossa frota" icon="car-front" subtitle="Escolha uma classe para ver os carros que pertencem a ela." />
       {erro && <Alert type="danger" message={erro} />}
 
-      {/* Seletor de classe */}
+      {/* Os cards das classes. Clicou, a frota mostra só os carros daquela classe */}
       <div className="row g-3 mb-4">
         {categorias.map((c) => {
           const ativa = c.id === classe;

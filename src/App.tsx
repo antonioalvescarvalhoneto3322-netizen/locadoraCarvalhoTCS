@@ -8,7 +8,8 @@ const ANO_ATUAL = new Date().getFullYear();
 function App() {
   const { pathname } = useLocation();
 
-  // Volta ao topo ao trocar de página.
+  // Sempre que a página muda, voltamos pro topo. Sem isso, a página nova
+  // abriria lá embaixo, no mesmo ponto em que a anterior estava rolada.
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);

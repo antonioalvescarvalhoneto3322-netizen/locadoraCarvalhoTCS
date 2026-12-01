@@ -1,12 +1,14 @@
 import axios from "axios";
 
-/** Instância do Axios apontando para o JSON Server (npm run server). */
+/** O Axios já configurado com o endereço da API (o JSON Server do npm run server).
+ * Assim os services só escrevem api.get("/marcas"), sem repetir o endereço todo. */
 export const api = axios.create({
   baseURL: "http://localhost:3001",
   headers: { "Content-Type": "application/json" },
 });
 
-/** Converte qualquer erro (Axios, regra de negócio ou outro) em uma mensagem amigável. */
+/** Transforma qualquer erro numa frase que a pessoa entenda.
+ * O caso mais comum é esquecer de ligar a API, então avisamos isso com todas as letras. */
 export function mensagemErro(erro: unknown): string {
   if (axios.isAxiosError(erro)) {
     if (!erro.response) {

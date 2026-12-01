@@ -41,7 +41,7 @@ export const tipoPagamentoLabel: Record<TipoPagamento, string> = {
   SALDO: "Saldo",
 };
 
-/** Soma apenas os pagamentos com status PAGO. */
+/** Soma só o que já foi pago de verdade. Pagamento pendente ou estornado não entra na conta. */
 export function totalPago(pagamentos: Pagamento[]): number {
   return pagamentos.filter((p) => p.status === "PAGO").reduce((soma, p) => soma + p.valor, 0);
 }

@@ -1,20 +1,21 @@
 /**
- * Ronco de motor sintetizado com a Web Audio API (não precisa de arquivo de áudio).
- * Simula a aceleração com três trocas de marcha.
- * Retorna uma função para interromper o som antes do fim.
+ * O ronco do motor da corrida. Não usamos arquivo de áudio: o som é criado
+ * na hora pelo navegador, com a Web Audio API.
+ * Ele acelera, troca de marcha três vezes e depois tira o pé.
+ * Devolve uma função que corta o som, caso a pessoa clique em Pular.
  */
 export function tocarRoncoMotor(duracao = 3.6): () => void {
   let ctx: AudioContext;
   try {
     ctx = new AudioContext();
   } catch {
-    return () => undefined; // navegador sem suporte a áudio
+    return () => undefined; // navegador sem áudio? Então a corrida segue em silêncio, sem erro
   }
   void ctx.resume();
   const t0 = ctx.currentTime + 0.05;
   const fim = t0 + duracao;
 
-  // Distorção: deixa o som "sujo" como um escapamento esportivo.
+  // Distorção: deixa o som mais "sujo" e agressivo, como escapamento de carro esportivo.
   const distorcao = ctx.createWaveShaper();
   const n = 1024;
   const curva = new Float32Array(n);
@@ -38,7 +39,8 @@ export function tocarRoncoMotor(duracao = 3.6): () => void {
   filtro.connect(volume);
   volume.connect(ctx.destination);
 
-  // Três osciladores = som grave e encorpado do motor.
+  // Três geradores de onda tocando juntos. Um sozinho soaria fino, como um apito;
+  // juntos fazem o som grave e encorpado de motor.
   const osciladores: { osc: OscillatorNode; mult: number }[] = [
     { osc: ctx.createOscillator(), mult: 1 },
     { osc: ctx.createOscillator(), mult: 0.5 },
@@ -48,16 +50,17 @@ export function tocarRoncoMotor(duracao = 3.6): () => void {
   osciladores[1].osc.type = "square";
   osciladores[2].osc.type = "sawtooth";
 
-  // Curva de rotação (Hz da explosão) ao longo do tempo: [segundos, frequência, troca brusca?]
+  // O "roteiro" da aceleração: em que segundo o motor chega em qual rotação.
+  // Cada linha é [segundo, frequência, é troca de marcha?]. Na troca, a rotação cai de repente.
   const rotacao: [number, number, boolean][] = [
     [0, 34, false],
-    [0.35, 38, false], // marcha lenta
-    [1.25, 135, false], // 1ª marcha
-    [1.33, 82, true], // troca
-    [2.25, 158, false], // 2ª marcha
-    [2.33, 104, true], // troca
-    [3.1, 172, false], // 3ª marcha
-    [duracao, 70, false], // tirando o pé
+    [0.35, 38, false], // parado, só roncando
+    [1.25, 135, false], // acelerando em 1ª
+    [1.33, 82, true], // troca de marcha: a rotação cai
+    [2.25, 158, false], // acelerando em 2ª
+    [2.33, 104, true], // troca de marcha de novo
+    [3.1, 172, false], // acelerando em 3ª
+    [duracao, 70, false], // tirando o pé do acelerador
   ];
 
   for (const { osc, mult } of osciladores) {
@@ -74,13 +77,14 @@ export function tocarRoncoMotor(duracao = 3.6): () => void {
     osc.stop(fim + 0.05);
   }
 
-  // O filtro "abre" junto com a rotação: mais agudo quando acelera.
+  // O filtro vai "abrindo" junto com a rotação. É isso que faz o som ficar
+  // mais agudo conforme o carro acelera, como num motor de verdade.
   filtro.frequency.setValueAtTime(rotacao[0][1] * 8, t0);
   for (const [tempo, freq] of rotacao.slice(1)) {
     filtro.frequency.linearRampToValueAtTime(freq * 9, t0 + tempo);
   }
 
-  // Ruído de fundo (vento/escapamento).
+  // Um chiado baixinho por trás, que lembra vento e escapamento.
   const buffer = ctx.createBuffer(1, ctx.sampleRate * duracao, ctx.sampleRate);
   const dados = buffer.getChannelData(0);
   for (let i = 0; i < dados.length; i++) dados[i] = Math.random() * 2 - 1;

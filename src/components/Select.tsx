@@ -10,7 +10,7 @@ interface SelectProps {
   value: string;
   options: SelectOption[];
   onChange: (valor: string) => void;
-  /** Primeira opção vazia (ex.: "Selecione..."). */
+  /** Texto da primeira opção, a que fica vazia (ex.: "Selecione..."). */
   placeholder?: string;
   error?: string;
   disabled?: boolean;

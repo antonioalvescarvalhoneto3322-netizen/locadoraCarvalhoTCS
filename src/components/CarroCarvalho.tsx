@@ -1,7 +1,8 @@
 import type { Ref } from "react";
 import carro from "../assets/carro-carvalho.png";
 
-/** Tamanho da imagem do carro e posição das rodas (em pixels da imagem). */
+/** Tamanho da imagem do carro e onde ficam as rodas nela (em pixels).
+ * Medimos essas posições na própria imagem pra encaixar as rodas que giram. */
 export const CARRO_LARGURA = 1000;
 export const CARRO_ALTURA = 326;
 const RODAS = [
@@ -13,7 +14,7 @@ interface CarroCarvalhoProps {
   className?: string;
 }
 
-/** Carro de corrida amarelo da Locadora Carvalho (nº 1). */
+/** O nosso carro de corrida amarelo nº 1, usado como imagem comum. */
 export function CarroCarvalho({ className = "" }: CarroCarvalhoProps) {
   return <img src={carro} alt="Carro de corrida amarelo nº 1 da Locadora Carvalho" className={`img-fluid ${className}`} />;
 }
@@ -39,8 +40,9 @@ interface CarroCarvalhoSvgProps {
 }
 
 /**
- * Versão para usar dentro de um <svg> (animação da corrida):
- * a imagem do carro com rodas desenhadas por cima, que podem girar.
+ * Versão do carro pra usar dentro de um <svg>, na animação da corrida.
+ * As rodas da imagem são paradas, então desenhamos rodas por cima delas.
+ * Assim dá pra fazer só as rodas girarem enquanto o carro anda.
  */
 export function CarroCarvalhoSvg({ rodaTraseiraRef, rodaDianteiraRef }: CarroCarvalhoSvgProps) {
   return (

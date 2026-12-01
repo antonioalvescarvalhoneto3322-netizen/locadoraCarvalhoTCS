@@ -13,7 +13,8 @@ export function formatarNumero(valor: number): string {
   return numero.format(valor || 0);
 }
 
-/** "2026-11-29" ou "2026-11-29T10:00" -> "29/11/2026" (ou "29/11/2026 10:00"). */
+/** Deixa a data no jeito brasileiro: "2026-11-29" vira "29/11/2026"
+ * e "2026-11-29T10:00" vira "29/11/2026 10:00". */
 export function formatarData(iso?: string): string {
   if (!iso) return "—";
   const [data, hora] = iso.split("T");
@@ -22,14 +23,16 @@ export function formatarData(iso?: string): string {
   return hora ? `${dia}/${mes}/${ano} ${hora.slice(0, 5)}` : `${dia}/${mes}/${ano}`;
 }
 
-/** Data/hora local atual no formato do input datetime-local (AAAA-MM-DDTHH:mm). */
+/** A data e hora de agora, no horário do Brasil, no formato que o campo de data e hora entende.
+ * Cuidado: o toISOString() sozinho usa o horário UTC, e depois das 21h a data
+ * sairia como se já fosse o dia seguinte. Por isso o ajuste do fuso. */
 export function agoraLocal(): string {
   const d = new Date();
   d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
   return d.toISOString().slice(0, 16);
 }
 
-/** Soma dias a uma data no formato datetime-local. */
+/** Soma alguns dias a uma data (usamos pra sugerir a devolução 3 dias depois da retirada). */
 export function somarDias(dataLocal: string, dias: number): string {
   const d = new Date(dataLocal);
   d.setDate(d.getDate() + dias);

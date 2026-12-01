@@ -39,7 +39,7 @@ export interface DevolucaoDados {
   observacoes: string;
 }
 
-/** Tudo o que a tela de detalhes da locação precisa (RF15). */
+/** Tudo o que a tela de detalhes da locação mostra, reunido num objeto só (RF15). */
 export interface LocacaoDetalhada {
   locacao: Locacao;
   cliente?: Cliente;
@@ -53,7 +53,7 @@ export interface LocacaoDetalhada {
   notaFiscal?: NotaFiscal;
 }
 
-/** Linha da listagem de locações (RF14). */
+/** Uma linha da lista de locações, já com o nome do cliente e do carro (RF14). */
 export interface LocacaoResumo {
   id: string;
   locacao: Locacao;
@@ -62,7 +62,8 @@ export interface LocacaoResumo {
 }
 
 
-/** Gera um número sequencial único no formato PREFIXO-ANO-00001. */
+/** Cria o próximo número de contrato ou de nota, tipo CTR-2026-00032.
+ * Se por acaso o número já existir, tenta o seguinte até achar um livre. */
 function proximoNumero(prefixo: string, existentes: string[]): string {
   const ano = new Date().getFullYear();
   let seq = existentes.length + 1;
@@ -89,19 +90,21 @@ async function semErro<T>(promessa: Promise<T>): Promise<T | undefined> {
 }
 
 export const locacaoProcessoService = {
-  /** Valor da diária do veículo (pela categoria do modelo). */
+  /** Quanto custa a diária desse carro. O caminho é: veículo → modelo → classe. */
   async valorDiaria(veiculoId: string): Promise<number> {
     return valorDiariaDoVeiculo(await veiculoService.buscarPorId(veiculoId));
   },
 
-  /** RF07, RF08, RF09 e RF10: registra a locação, gera o contrato e a vistoria de retirada. */
+  /** O coração do sistema: registra uma locação nova.
+   * Primeiro confere todas as regras; se estiver tudo certo, cria a locação,
+   * o contrato e a vistoria de retirada (RF07, RF08, RF09 e RF10). */
   async registrar(dados: NovaLocacaoDados): Promise<Locacao> {
     if (!dados.clienteId) throw new RegraNegocioError("Selecione o cliente.");
     if (!dados.veiculoId) throw new RegraNegocioError("Selecione o veículo.");
     if (!dados.dataRetirada || !dados.dataDevolucaoPrevista) {
       throw new RegraNegocioError("Informe a data de retirada e a data de devolução prevista.");
     }
-    // RN02
+    // RN02: não dá pra devolver antes de retirar
     if (new Date(dados.dataDevolucaoPrevista) <= new Date(dados.dataRetirada)) {
       throw new RegraNegocioError(
         "A data de devolução prevista deve ser posterior à data de retirada.",
@@ -115,13 +118,14 @@ export const locacaoProcessoService = {
       manutencaoService.listar(),
     ]);
 
-    // RN03
+    // RN03: com a CNH vencida, não aluga
     if (cnhVencida(cliente, new Date(dados.dataRetirada))) {
       throw new RegraNegocioError(
         `A CNH de ${cliente.nome} está vencida. Não é possível registrar a locação.`,
       );
     }
-    // RN01 (e veículo em manutenção também não pode ser locado)
+    // RN01: carro que já está alugado não pode ser alugado de novo.
+    // E carro na oficina também não, por motivo óbvio.
     const situacao = calcularSituacao(veiculo.id ?? "", locacoes, manutencoes);
     if (situacao === "LOCADO") {
       throw new RegraNegocioError("Este veículo já possui uma locação em aberto.");
@@ -130,7 +134,7 @@ export const locacaoProcessoService = {
       throw new RegraNegocioError("Este veículo está em manutenção e não pode ser locado.");
     }
 
-    // RF08
+    // RF08: calcula o valor previsto e cria a locação
     const valorDiaria = await valorDiariaDoVeiculo(veiculo);
     const locacao = await locacaoService.criar({
       dataRetirada: dados.dataRetirada,
@@ -143,7 +147,7 @@ export const locacaoProcessoService = {
     });
     const locacaoId = locacao.id ?? "";
 
-    // RF09
+    // RF09: todo aluguel tem o seu contrato, com número único
     const contratos = await contratoService.listar();
     await contratoService.criar({
       numero: proximoNumero("CTR", contratos.map((c) => c.numero)),
@@ -152,7 +156,7 @@ export const locacaoProcessoService = {
       locacaoId,
     });
 
-    // RF10
+    // RF10: registra como o carro saiu (km, combustível e observações)
     await vistoriaService.criar({
       tipo: "RETIRADA",
       data: dados.dataRetirada,
@@ -165,7 +169,8 @@ export const locacaoProcessoService = {
     return locacao;
   },
 
-  /** RF11: vistoria de devolução, recálculo do valor e atualização do km do veículo. */
+  /** RF11: o carro voltou. Registra a vistoria de devolução, recalcula o valor
+   * pela data real (atrasou, paga mais diária) e atualiza o km do carro. */
   async finalizar(locacaoId: string, dados: DevolucaoDados): Promise<Locacao> {
     const locacao = await locacaoService.buscarPorId(locacaoId);
     if (locacao.status !== "ABERTA") {
@@ -176,7 +181,7 @@ export const locacaoProcessoService = {
       throw new RegraNegocioError("A data de devolução real deve ser posterior à data de retirada.");
     }
     if (!dados.kmDevolucao) throw new RegraNegocioError("Informe o km de devolução.");
-    // RN04
+    // RN04: o carro não pode voltar com menos km do que saiu
     if (dados.kmDevolucao < locacao.kmRetirada) {
       throw new RegraNegocioError(
         `O km de devolução (${dados.kmDevolucao}) não pode ser menor que o km de retirada (${locacao.kmRetirada}).`,
@@ -215,7 +220,8 @@ export const locacaoProcessoService = {
     return locacaoService.atualizar(locacaoId, { ...locacao, status: "CANCELADA" });
   },
 
-  /** RF13 + RN05: no máximo uma nota fiscal, e só para locação finalizada. */
+  /** RF13 e RN05: emite a nota fiscal. Só vale pra locação finalizada,
+   * e cada locação pode ter uma nota só. */
   async emitirNotaFiscal(locacaoId: string): Promise<NotaFiscal> {
     const locacao = await locacaoService.buscarPorId(locacaoId);
     if (locacao.status !== "FINALIZADA") {
@@ -234,7 +240,8 @@ export const locacaoProcessoService = {
     });
   },
 
-  /** RF15: reúne todos os dados de uma locação. */
+  /** RF15: junta tudo sobre uma locação pra tela de detalhes.
+   * Se algum dado ligado foi apagado (ex.: o cliente), a tela abre mesmo assim. */
   async detalhar(locacaoId: string): Promise<LocacaoDetalhada> {
     const locacao = await locacaoService.buscarPorId(locacaoId);
     const [cliente, veiculo, contratos, vistorias, pagamentos, notas] = await Promise.all([
@@ -265,7 +272,8 @@ export const locacaoProcessoService = {
     };
   },
 
-  /** RF14: listagem com filtro por status e por cliente. */
+  /** RF14: a lista de locações, com filtro por status e por cliente.
+   * As mais recentes aparecem primeiro. */
   async listarResumo(filtro: {
     status?: StatusLocacao;
     clienteId?: string;

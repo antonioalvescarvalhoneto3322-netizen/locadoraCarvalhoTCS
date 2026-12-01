@@ -5,18 +5,19 @@ import { tocarRoncoMotor } from "./motorSom";
 
 interface CorridaLocacaoProps {
   show: boolean;
-  /** Texto exibido durante a corrida (ex.: "Locação #12 registrada!"). */
+  /** Mensagem que aparece embaixo da pista (ex.: "Locação #12 registrada!"). */
   message: string;
-  /** Chamado quando a animação termina (ou o usuário pula). */
+  /** O que fazer quando a corrida acaba ou quando a pessoa clica em Pular. */
   onFinish: () => void;
 }
 
 const DURACAO_MS = 3600;
 
 /**
- * Animação 2D exibida quando uma locação é registrada:
- * o carro amarelo com placa CARVALHO atravessa a pista com ronco de motor.
- * A animação usa a Web Animations API (sem arquivos CSS).
+ * A comemoração quando uma locação é registrada: o carro nº 1 da Carvalho
+ * atravessa a pista com ronco de motor.
+ * Tudo é animado com a Web Animations API (elemento.animate), então
+ * não precisamos de nenhum arquivo CSS, só Bootstrap.
  */
 export function CorridaLocacao({ show, message, onFinish }: CorridaLocacaoProps) {
   const carroRef = useRef<SVGGElement>(null);
@@ -41,7 +42,7 @@ export function CorridaLocacao({ show, message, onFinish }: CorridaLocacaoProps)
         carroRef.current.animate(
           [
             { transform: "translate(-460px, 0)", offset: 0 },
-            { transform: "translate(-430px, 0)", offset: 0.12 }, // saída (motor enchendo)
+            { transform: "translate(-430px, 0)", offset: 0.12 }, // fica quase parado no começo, como se estivesse esperando o motor encher
             { transform: "translate(300px, -3px)", offset: 0.55 },
             { transform: "translate(1100px, 0)", offset: 1 },
           ],
@@ -50,7 +51,7 @@ export function CorridaLocacao({ show, message, onFinish }: CorridaLocacaoProps)
       );
     }
     if (tremorRef.current) {
-      // trepidação da carroceria
+      // uma tremidinha na carroceria, pra parecer que está em alta velocidade
       animacoes.push(
         tremorRef.current.animate(
           [{ transform: "translateY(0)" }, { transform: "translateY(-2px)" }, { transform: "translateY(0)" }],
@@ -116,7 +117,7 @@ export function CorridaLocacao({ show, message, onFinish }: CorridaLocacaoProps)
             </pattern>
           </defs>
           <rect width="1000" height="320" fill="url(#ceu)" />
-          {/* arquibancada / luzes ao fundo */}
+          {/* arquibancada e luzes do fundo (também andam, pra dar sensação de movimento) */}
           <g ref={fundoRef}>
             {Array.from({ length: 12 }, (_, i) => (
               <g key={i}>
@@ -128,7 +129,7 @@ export function CorridaLocacao({ show, message, onFinish }: CorridaLocacaoProps)
           <text x={500} y={45} textAnchor="middle" fill="#ffc107" fontSize={26} fontWeight={800} fontFamily="Arial, sans-serif" letterSpacing={6}>
             LOCADORA CARVALHO
           </text>
-          {/* pista */}
+          {/* a pista: zebra vermelha e branca + asfalto com faixas amarelas */}
           <rect y={150} width={1000} height={14} fill="url(#zebra)" />
           <rect y={164} width={1000} height={156} fill="#2b2b2b" />
           <g ref={faixasRef}>
@@ -136,11 +137,11 @@ export function CorridaLocacao({ show, message, onFinish }: CorridaLocacaoProps)
               <rect key={i} x={i * 160} y={238} width={90} height={7} rx={3} fill="#ffc107" />
             ))}
           </g>
-          {/* linhas de velocidade */}
+          {/* risquinhos brancos que dão a ideia de vento passando */}
           {[190, 215, 285, 300].map((y, i) => (
             <rect key={y} x={60 + i * 210} y={y} width={120 + i * 20} height={2} fill="#ffffff" opacity={0.25} />
           ))}
-          {/* carro */}
+          {/* o carro: o grupo de fora anda pela pista, o de dentro faz a tremidinha */}
           <g ref={carroRef}>
             <g ref={tremorRef}>
               <g transform="translate(0, 160) scale(0.42)">

@@ -5,8 +5,9 @@ import { modeloService } from "./modeloService";
 import { veiculoService } from "./veiculoService";
 
 /**
- * RN06: um registro que possui dependentes não pode ser excluído.
- * Cada função lança RegraNegocioError com a mensagem para o usuário.
+ * RN06: não dá pra excluir algo que tem "filhos" ligados a ele.
+ * Ex.: se a BMW tem modelos cadastrados, excluir a BMW deixaria esses modelos órfãos.
+ * Cada função confere um tipo de registro e, se tiver filhos, avisa quantos são.
  */
 export const dependenciaService = {
   async verificarMarca(id: string): Promise<void> {

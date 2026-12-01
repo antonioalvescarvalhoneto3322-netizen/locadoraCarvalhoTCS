@@ -25,7 +25,8 @@ export const situacaoVeiculoLabel: Record<SituacaoVeiculo, string> = {
   MANUTENCAO: "Em manutenção",
 };
 
-/** Normaliza a placa: maiúsculas e sem traço/espaços (ABC-1D23 -> ABC1D23). */
+/** Deixa a placa sempre no mesmo formato: maiúscula, sem traço e sem espaço.
+ * Assim "abc-1d23" e "ABC1D23" são reconhecidas como a mesma placa. */
 export function normalizarPlaca(placa: string): string {
   return placa.toUpperCase().replace(/[^A-Z0-9]/g, "");
 }

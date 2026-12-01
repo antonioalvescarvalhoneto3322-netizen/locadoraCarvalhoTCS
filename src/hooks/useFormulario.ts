@@ -5,17 +5,18 @@ import type { EstadoNavegacao } from "./useCrudList";
 
 interface UseFormularioOptions<T> {
   inicial: T;
-  /** Busca o registro quando a rota tem :id (modo edição). */
+  /** Como buscar o registro quando a URL tem um :id, ou seja, quando é edição. */
   buscar: (id: string) => Promise<T>;
-  /** Para onde voltar depois de salvar/cancelar. */
+  /** Pra qual tela voltar depois de salvar ou cancelar. */
   voltarPara: string;
 }
 
 export type Erros<T> = Partial<Record<keyof T, string>>;
 
 /**
- * Lógica comum dos formulários de cadastro: modo novo/edição,
- * estado tipado dos campos, erros de validação e mensagens.
+ * O que todo formulário de cadastro precisa, num lugar só:
+ * descobrir se é cadastro novo ou edição, guardar o que a pessoa digita,
+ * mostrar os erros de validação e voltar pra listagem depois de salvar.
  */
 export function useFormulario<T extends { id?: string }>({ inicial, buscar, voltarPara }: UseFormularioOptions<T>) {
   const { id } = useParams<{ id: string }>();
@@ -35,13 +36,15 @@ export function useFormulario<T extends { id?: string }>({ inicial, buscar, volt
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id]);
 
-  /** Altera um campo, já com o tipo correto (string, number...). */
+  /** Muda um campo do formulário. O TypeScript confere se o valor tem o tipo certo:
+   * alterar("ano", "abc") dá erro, porque ano é número. */
   function alterar<K extends keyof T>(campo: K, valor: T[K]) {
     setDados((atual) => ({ ...atual, [campo]: valor }));
     setErros((atual) => ({ ...atual, [campo]: undefined }));
   }
 
-  /** Executa o salvamento e volta para a listagem com mensagem de sucesso. */
+  /** Salva e, se der certo, volta pra listagem levando a mensagem de sucesso.
+   * Se der errado, a mensagem de erro aparece no topo do formulário. */
   async function salvar(acao: (dados: T) => Promise<unknown>, mensagemSucesso: string) {
     setErroGeral("");
     setSalvando(true);
@@ -73,7 +76,7 @@ export function useFormulario<T extends { id?: string }>({ inicial, buscar, volt
   };
 }
 
-/** true se não houver nenhum erro preenchido. */
+/** Responde true quando o formulário está ok, sem nenhum erro. */
 export function semErros<T>(erros: Erros<T>): boolean {
   return Object.values(erros).every((mensagem) => !mensagem);
 }
